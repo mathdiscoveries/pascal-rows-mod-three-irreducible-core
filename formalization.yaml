@@ -33,9 +33,9 @@ sources:
   - title: "Rows of Pascal's triangle mod 3 factor over Q by their ternary digits: one irreducible core once two digits are 2"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/pascal-rows-mod-three-irreducible-core"
+    id: "https://doi.org/10.5281/zenodo.25372346"
     type: original-proof
-    location: "https://mathdiscoveries.org/results/pascal-rows-mod-three-irreducible-core"
+    location: "https://doi.org/10.5281/zenodo.25372346"
     relationship: other
     author_endorsement: participated
     note: >-
@@ -48,6 +48,7 @@ sources:
       criterion and the real roots of the core were not found in the searches
       logged. AI systems generated and checked this formalization. No human
       mathematician has yet refereed the proof.
+      Companion page: https://mathdiscoveries.org/results/pascal-rows-mod-three-irreducible-core.
   - title: "On digital sequences associated with Pascal's triangle"
     authors:
       - "P. Mathonet"
