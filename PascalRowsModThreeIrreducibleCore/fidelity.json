@@ -1,0 +1,178 @@
+{
+  "schema_version": 2,
+  "target": "PascalRowsModThreeIrreducibleCore",
+  "spec_module": "Challenge",
+  "sources_sha256": "a46127215761295648423a7c750157b5a60908bcc15f08223d4ce42decd09be5",
+  "discipline": "pure-math",
+  "open_problems": [],
+  "external_hypotheses": [],
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": "All 13 Challenge statements and three definitions against the six claims and conventions in the informal claim ledger. Factorization and irreducibility are over ℚ. Real roots count multiplicity after extension to ℝ.",
+  "out_of_scope_note": "The numerical examples are illustrations. Literature attribution, priority, proof correctness, axiom use and comparator results are outside this statement audit.",
+  "claims": [
+    {
+      "claim_id": "B_eq_prod_cyclotomic_mul_G",
+      "lean_theorem": "PascalRowsModThreeIrreducibleCore.B_eq_prod_cyclotomic_mul_G",
+      "lean_statement_sha256": "eadd3c4988ad332fa9b6ceac5a2df789bd8c82e7d600417ab0733602cfe2d4a2",
+      "informal_statement": "For every natural number `n`, `B_n = (prod_{i in O} prod_{j=0}^{i} Phi_(2*3^j)) * G_D`, a product of irreducible factors over `Q` when `D` has at least two elements (with claim 3), and of cyclotomic factors only when `D` has at most one element (with claim 2).",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "B_eq_prod_mul_G",
+      "lean_theorem": "PascalRowsModThreeIrreducibleCore.B_eq_prod_mul_G",
+      "lean_statement_sha256": "633f2a300aa65641f7664abefe3ac68d6ed4d60389d0999aa2cb4de27cbabe32",
+      "informal_statement": "For every natural number `n`, `B_n = (prod_{i in O} (1 + x^(3^i))) * G_D`, where `O` and `D` are the places of the digits 1 and 2 of `n`.",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "B_irreducible_iff",
+      "lean_theorem": "PascalRowsModThreeIrreducibleCore.B_irreducible_iff",
+      "lean_statement_sha256": "78a0bc017774587536a38abf56d21c6a57fd8ca7aaaf17c6a042f0484c2a2907",
+      "informal_statement": "For every natural number `n`, `B_n` is irreducible over `Q` if and only if `n = 1`, or `O` is empty and `D` has at least two elements.",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "B_natDegree",
+      "lean_theorem": "PascalRowsModThreeIrreducibleCore.B_natDegree",
+      "lean_statement_sha256": "7185b82691a16629b793c9688de8222807e007ed6cca1b7cda23eff94ddb4532",
+      "informal_statement": "For every natural number `n`, `B_n` has degree exactly `n`.",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "G_empty",
+      "lean_theorem": "PascalRowsModThreeIrreducibleCore.G_empty",
+      "lean_statement_sha256": "7178d8de501059011246c0d479df7f5b48f85aaa4d0a765c784b770c7c9586b9",
+      "informal_statement": "`G_{} = 1`.",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "G_irreducible",
+      "lean_theorem": "PascalRowsModThreeIrreducibleCore.G_irreducible",
+      "lean_statement_sha256": "ae1e4892991c35cf8b7bb4dacfe13d62bd2f04d95fd3f8a39321dbfe716344d8",
+      "informal_statement": "For every finite set `D` of places with at least two elements, `G_D` is irreducible over `Q`.",
+      "fidelity": "exact",
+      "nonvacuous_witness": "PascalRowsModThreeIrreducibleCore.G_irreducible_nonvacuous"
+    },
+    {
+      "claim_id": "G_monic",
+      "lean_theorem": "PascalRowsModThreeIrreducibleCore.G_monic",
+      "lean_statement_sha256": "5415c5aa6a8b7ba7abd7671379e7e28e37830ccc390009d6733a7cdf72174d4e",
+      "informal_statement": "For every finite set `D` of places, `G_D` is monic, so the degree statement is not a junk value of the zero polynomial.",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "G_natDegree",
+      "lean_theorem": "PascalRowsModThreeIrreducibleCore.G_natDegree",
+      "lean_statement_sha256": "8283c307cef2402c27f895d6c5372331827750da63666b88f3dc1abf2793142a",
+      "informal_statement": "For every finite set `D` of places, `G_D` has degree `2 * sum_{i in D} 3^i`.",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "G_real_roots",
+      "lean_theorem": "PascalRowsModThreeIrreducibleCore.G_real_roots",
+      "lean_statement_sha256": "3004c2455994b40894e5cf35926fda87e874ae1763267c8422badffb72dc24c7",
+      "informal_statement": "For every finite set `D` of places with at least two elements, there are real numbers `r < s < 0` with `r * s = 1` such that the multiset of real roots of `G_D` is exactly `{r, s}`; in particular both roots are simple.",
+      "fidelity": "exact",
+      "nonvacuous_witness": "PascalRowsModThreeIrreducibleCore.G_real_roots_nonvacuous"
+    },
+    {
+      "claim_id": "G_singleton",
+      "lean_theorem": "PascalRowsModThreeIrreducibleCore.G_singleton",
+      "lean_statement_sha256": "1aedd84af128f8bb0ddac9f5ee2392d143775b5514c421d639ee13092ae6912e",
+      "informal_statement": "For every place `i`, `G_{{i}} = (1 + x^(3^i))^2`.",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "cyclotomic_factor_injective",
+      "lean_theorem": "PascalRowsModThreeIrreducibleCore.cyclotomic_factor_injective",
+      "lean_statement_sha256": "c798daa596f096c45d4b05f6ae1a16a9246309ec28ba2a0a6cf89d20ee8d00ba",
+      "informal_statement": "The map `j -> Phi_(2*3^j)` is injective.",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "cyclotomic_irreducible",
+      "lean_theorem": "PascalRowsModThreeIrreducibleCore.cyclotomic_irreducible",
+      "lean_statement_sha256": "147b906308a4291ad58d409d7eeff992cef1a1aa3b64ef4c27005dad310cbdae",
+      "informal_statement": "For every `j`, `Phi_(2*3^j)` is irreducible over `Q`.",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "one_add_X_pow_eq_prod_cyclotomic",
+      "lean_theorem": "PascalRowsModThreeIrreducibleCore.one_add_X_pow_eq_prod_cyclotomic",
+      "lean_statement_sha256": "422de2cfbf1c51fb79529291f89401baa5e151a0712a9256b9d4b21f66aec801",
+      "informal_statement": "For every place `i`, `1 + x^(3^i) = prod_{j=0}^{i} Phi_(2*3^j)`.",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "PascalRowsModThreeIrreducibleCore.B",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Conventions and Definitions, PascalRowsModThreeIrreducibleCore.B",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Finset.range (n + 1) includes both endpoints. Each natural remainder is cast into ℚ before embedding as a constant coefficient."
+    },
+    {
+      "decl": "PascalRowsModThreeIrreducibleCore.places",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Conventions and Definitions, PascalRowsModThreeIrreducibleCore.places",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "The units digit has index 0. The length bound excludes padding and makes getD’s default unreachable. Zero has no positions and digits above 2 never match."
+    },
+    {
+      "decl": "PascalRowsModThreeIrreducibleCore.G",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Conventions and Definitions, PascalRowsModThreeIrreducibleCore.G",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "For yᵢ = X^(3^i), the products use 1 + yᵢ + yᵢ² and 1 − yᵢ + yᵢ². The factor 3 multiplies only the first product and 1/2 scales the difference."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "PascalRowsModThreeIrreducibleCore.B",
+      "kind": "modulo_operator",
+      "justification": "The divisor 3 is positive. Nat remainder gives 0, 1 or 2 before the cast to ℚ, preserving the specified representatives."
+    },
+    {
+      "declaration": "PascalRowsModThreeIrreducibleCore.B_natDegree",
+      "kind": "junk_value_api",
+      "justification": "The coefficient of X^n is choose(n,n) mod 3 = 1. Thus B n is nonzero even at n = 0, where B 0 = 1 and degree zero is genuine."
+    },
+    {
+      "declaration": "PascalRowsModThreeIrreducibleCore.G",
+      "kind": "division_operator",
+      "justification": "Polynomial.C takes the exact rational 1/2. The denominator 2 is nonzero in ℚ."
+    },
+    {
+      "declaration": "PascalRowsModThreeIrreducibleCore.G",
+      "kind": "nat_truncating_sub",
+      "justification": "At Challenge.lean line 28, X^(3^i) belongs to ℚ[X], so 1 − X^(3^i) uses polynomial subtraction. The outer difference also lies in ℚ[X]. Neither subtraction truncates."
+    },
+    {
+      "declaration": "PascalRowsModThreeIrreducibleCore.G_natDegree",
+      "kind": "junk_value_api",
+      "justification": "G_monic excludes zero over ℚ. In particular G ∅ = 1 by the empty products, and for nonempty D the proposed degree is positive."
+    }
+  ]
+}

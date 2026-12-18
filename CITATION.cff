@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+type: software
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+title: "Rows of Pascal's triangle mod 3 factor over Q by their ternary digits"
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: "Apache-2.0"
+url: "https://mathdiscoveries.org/results/pascal-rows-mod-three-irreducible-core"
+abstract: "Standalone pure-kernel Lean 4 + Mathlib formalization of the factorization over Q of the row polynomials B_n(x) = sum_k (C(n,k) mod 3) x^k of Pascal's triangle mod 3 (5 main theorems and 8 supporting statements, 13 comparison targets, zero sorry in Solution.lean and the proved library while Challenge.lean intentionally holds 13 sorry specification stubs, zero native_decide, standard axioms only). The case of at most one digit 2 is due to Mathonet, Rigo, Stipulanti and Zenaidi (arXiv:2201.06636). Generated and checked by AI systems. No human mathematician has yet refereed the proof."

@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PascalRowsModThreeIrreducibleCore.B_eq_prod_mul_G",
+    "PascalRowsModThreeIrreducibleCore.G_empty",
+    "PascalRowsModThreeIrreducibleCore.G_singleton",
+    "PascalRowsModThreeIrreducibleCore.G_monic",
+    "PascalRowsModThreeIrreducibleCore.G_natDegree",
+    "PascalRowsModThreeIrreducibleCore.G_irreducible",
+    "PascalRowsModThreeIrreducibleCore.one_add_X_pow_eq_prod_cyclotomic",
+    "PascalRowsModThreeIrreducibleCore.cyclotomic_irreducible",
+    "PascalRowsModThreeIrreducibleCore.cyclotomic_factor_injective",
+    "PascalRowsModThreeIrreducibleCore.B_eq_prod_cyclotomic_mul_G",
+    "PascalRowsModThreeIrreducibleCore.B_natDegree",
+    "PascalRowsModThreeIrreducibleCore.B_irreducible_iff",
+    "PascalRowsModThreeIrreducibleCore.G_real_roots"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

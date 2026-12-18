@@ -1,0 +1,118 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+Generated and checked by AI systems.
+-/
+module
+
+public import PascalRowsModThreeIrreducibleCore
+
+/-!
+# Axiom Verification Audit (`PascalRowsModThreeIrreducibleCore.Verify`)
+
+Prints the Lean 4 kernel axioms used by 100% of public theorems across
+`PascalRowsModThreeIrreducibleCore`. A clean pure-kernel audit must show ONLY
+Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+-/
+
+-- Factor.lean
+#print axioms PascalRowsModThreeIrreducibleCore.B_eq_Bc
+#print axioms PascalRowsModThreeIrreducibleCore.coeff_Bc
+#print axioms PascalRowsModThreeIrreducibleCore.lucas3
+#print axioms PascalRowsModThreeIrreducibleCore.coeff_X_pow_mul_expand
+#print axioms PascalRowsModThreeIrreducibleCore.Bc_rec
+#print axioms PascalRowsModThreeIrreducibleCore.Bc_rec0
+#print axioms PascalRowsModThreeIrreducibleCore.Bc_rec1
+#print axioms PascalRowsModThreeIrreducibleCore.Bc_rec2
+#print axioms PascalRowsModThreeIrreducibleCore.Bc_four
+#print axioms PascalRowsModThreeIrreducibleCore.Bc1_rec2
+#print axioms PascalRowsModThreeIrreducibleCore.Bc2_rec2
+#print axioms PascalRowsModThreeIrreducibleCore.mem_places
+#print axioms PascalRowsModThreeIrreducibleCore.div_three_pow_succ
+#print axioms PascalRowsModThreeIrreducibleCore.places_three_mul_add
+#print axioms PascalRowsModThreeIrreducibleCore.places_three_mul_add_self
+#print axioms PascalRowsModThreeIrreducibleCore.zero_notMem_image
+#print axioms PascalRowsModThreeIrreducibleCore.injOn_succ
+#print axioms PascalRowsModThreeIrreducibleCore.expand_y
+#print axioms PascalRowsModThreeIrreducibleCore.expand_s
+#print axioms PascalRowsModThreeIrreducibleCore.expand_t
+#print axioms PascalRowsModThreeIrreducibleCore.expand_o
+#print axioms PascalRowsModThreeIrreducibleCore.expand_sProd
+#print axioms PascalRowsModThreeIrreducibleCore.expand_tProd
+#print axioms PascalRowsModThreeIrreducibleCore.expand_oProd
+#print axioms PascalRowsModThreeIrreducibleCore.sProd_insert
+#print axioms PascalRowsModThreeIrreducibleCore.tProd_insert
+#print axioms PascalRowsModThreeIrreducibleCore.sProd_insert_zero
+#print axioms PascalRowsModThreeIrreducibleCore.tProd_insert_zero
+#print axioms PascalRowsModThreeIrreducibleCore.oProd_insert_zero
+#print axioms PascalRowsModThreeIrreducibleCore.G_def
+#print axioms PascalRowsModThreeIrreducibleCore.Gt_def
+#print axioms PascalRowsModThreeIrreducibleCore.C_half_mul_two
+#print axioms PascalRowsModThreeIrreducibleCore.expand_G
+#print axioms PascalRowsModThreeIrreducibleCore.expand_Gt
+#print axioms PascalRowsModThreeIrreducibleCore.G_empty
+#print axioms PascalRowsModThreeIrreducibleCore.G_singleton
+#print axioms PascalRowsModThreeIrreducibleCore.places_zero
+#print axioms PascalRowsModThreeIrreducibleCore.Bc_factor
+#print axioms PascalRowsModThreeIrreducibleCore.B_eq_prod_mul_G
+#print axioms PascalRowsModThreeIrreducibleCore.monic_add_sq
+#print axioms PascalRowsModThreeIrreducibleCore.s_monic
+#print axioms PascalRowsModThreeIrreducibleCore.t_monic
+#print axioms PascalRowsModThreeIrreducibleCore.sProd_monic
+#print axioms PascalRowsModThreeIrreducibleCore.tProd_monic
+#print axioms PascalRowsModThreeIrreducibleCore.sProd_natDegree
+#print axioms PascalRowsModThreeIrreducibleCore.tProd_natDegree
+#print axioms PascalRowsModThreeIrreducibleCore.G_eq
+#print axioms PascalRowsModThreeIrreducibleCore.G_aux_lt
+#print axioms PascalRowsModThreeIrreducibleCore.G_monic
+#print axioms PascalRowsModThreeIrreducibleCore.G_natDegree
+#print axioms PascalRowsModThreeIrreducibleCore.expand_prod_cyc
+#print axioms PascalRowsModThreeIrreducibleCore.one_add_X_pow_eq_prod_cyclotomic
+#print axioms PascalRowsModThreeIrreducibleCore.cyclotomic_irreducible
+#print axioms PascalRowsModThreeIrreducibleCore.cyclotomic_factor_injective
+#print axioms PascalRowsModThreeIrreducibleCore.B_eq_prod_cyclotomic_mul_G
+#print axioms PascalRowsModThreeIrreducibleCore.B_natDegree
+
+-- Irreducible.lean
+#print axioms PascalRowsModThreeIrreducibleCore.exists_half
+#print axioms PascalRowsModThreeIrreducibleCore.hZ_spec
+#print axioms PascalRowsModThreeIrreducibleCore.two_mul_gZ
+#print axioms PascalRowsModThreeIrreducibleCore.map_sProd
+#print axioms PascalRowsModThreeIrreducibleCore.map_tProd
+#print axioms PascalRowsModThreeIrreducibleCore.map_gZ
+#print axioms PascalRowsModThreeIrreducibleCore.gZ_monic
+#print axioms PascalRowsModThreeIrreducibleCore.gZ_natDegree
+#print axioms PascalRowsModThreeIrreducibleCore.three_eq_zero
+#print axioms PascalRowsModThreeIrreducibleCore.t_mod
+#print axioms PascalRowsModThreeIrreducibleCore.map_gZ_zmod
+#print axioms PascalRowsModThreeIrreducibleCore.neg_one_pow_three_pow
+#print axioms PascalRowsModThreeIrreducibleCore.eval_sProd
+#print axioms PascalRowsModThreeIrreducibleCore.eval_tProd
+#print axioms PascalRowsModThreeIrreducibleCore.two_mul_gZ_eval
+#print axioms PascalRowsModThreeIrreducibleCore.taylor_one_add_X
+#print axioms PascalRowsModThreeIrreducibleCore.mem_span_three_of_cast
+#print axioms PascalRowsModThreeIrreducibleCore.shift_isEisenstein
+#print axioms PascalRowsModThreeIrreducibleCore.G_irreducible
+#print axioms PascalRowsModThreeIrreducibleCore.natDegree_one_add_X_pow
+#print axioms PascalRowsModThreeIrreducibleCore.natDegree_one_add_X
+#print axioms PascalRowsModThreeIrreducibleCore.not_isUnit_one_add_X_pow
+#print axioms PascalRowsModThreeIrreducibleCore.B_irreducible_iff
+
+-- RealRoots.lean
+#print axioms PascalRowsModThreeIrreducibleCore.quad_minus_pos
+#print axioms PascalRowsModThreeIrreducibleCore.quad_plus_pos
+#print axioms PascalRowsModThreeIrreducibleCore.three_pow_odd
+#print axioms PascalRowsModThreeIrreducibleCore.eval_G_map
+#print axioms PascalRowsModThreeIrreducibleCore.gR_pos
+#print axioms PascalRowsModThreeIrreducibleCore.gR_neg_one
+#print axioms PascalRowsModThreeIrreducibleCore.gR_neg_one_lt
+#print axioms PascalRowsModThreeIrreducibleCore.palin_plus
+#print axioms PascalRowsModThreeIrreducibleCore.palin_minus
+#print axioms PascalRowsModThreeIrreducibleCore.gR_inv
+#print axioms PascalRowsModThreeIrreducibleCore.gR_neg
+#print axioms PascalRowsModThreeIrreducibleCore.ratio_lt
+#print axioms PascalRowsModThreeIrreducibleCore.rho_lt
+#print axioms PascalRowsModThreeIrreducibleCore.gR_exists_root
+#print axioms PascalRowsModThreeIrreducibleCore.rho_eq_three_of_root
+#print axioms PascalRowsModThreeIrreducibleCore.G_real_roots

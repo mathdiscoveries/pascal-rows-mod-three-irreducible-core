@@ -1,0 +1,188 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Rows of Pascal's triangle mod 3 factor over Q by their ternary digits"
+  description: >-
+    Lean 4 + Mathlib formalization factoring over Q the row polynomials
+    B_n(x) = sum_k (C(n,k) mod 3) x^k of Pascal's triangle mod 3. Writing n in
+    base 3, each digit 1 at place i contributes 1 + x^(3^i), the product of
+    cyclotomic polynomials Phi_(2*3^j) for j <= i, and the digits 2 together
+    contribute one core factor G_D. G_D is 1 with no digit 2, (1 + x^(3^i))^2
+    with one digit 2 at place i, and an irreducible monic polynomial of degree
+    2 * sum 3^i with two or more. So B_n is irreducible exactly when n = 1 or
+    n has no digit 1 and at least two digits 2. For every finite D with at
+    least two elements, G_D has exactly two simple negative real roots with
+    product 1. At most one digit 2 is due to Mathonet, Rigo, Stipulanti and
+    Zenaidi (arXiv:2201.06636); two or more digits 2 was not found in the
+    searches logged. All 5 main theorems and 8 supporting statements (13
+    comparison targets) have zero sorry, zero native_decide, and standard
+    axioms only.
+    https://mathdiscoveries.org/results/pascal-rows-mod-three-irreducible-core
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11B65", "12E05", "11R18", "05A10"]
+
+sources:
+  - title: "Rows of Pascal's triangle mod 3 factor over Q by their ternary digits: one irreducible core once two digits are 2"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/pascal-rows-mod-three-irreducible-core"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/pascal-rows-mod-three-irreducible-core"
+    relationship: other
+    author_endorsement: participated
+    note: >-
+      Companion result page (no standalone manuscript deposited yet). All 5
+      main theorems and 8 supporting statements (13 comparison targets) are
+      proved in Lean (13 of 13). The rows with at
+      most one digit 2 are due to Mathonet, Rigo, Stipulanti and Zenaidi, and
+      the cyclotomic splitting of 1 + x^(3^i) is classical; the general
+      factorization, the irreducible core and its degree, the irreducibility
+      criterion and the real roots of the core were not found in the searches
+      logged. AI systems generated and checked this formalization. No human
+      mathematician has yet refereed the proof.
+  - title: "On digital sequences associated with Pascal's triangle"
+    authors:
+      - "P. Mathonet"
+      - "M. Rigo"
+      - "M. Stipulanti"
+      - "N. Zénaïdi"
+    id: "arXiv:2201.06636"
+    type: paper
+    location: "https://arxiv.org/abs/2201.06636"
+    relationship: background
+    note: >-
+      Section 3, Proposition 7 and Remark 9 (v1, pp. 6-7) treat the mod-3
+      rows whose base-3 expansion has at most one digit 2; this package's
+      G_empty, G_singleton and B_eq_prod_mul_G restricted to |D| <= 1 cover
+      that case. Published in Aequationes Math. 97 (2023) 391-423,
+      doi:10.1007/s00010-022-00932-z, Zbl 1511.05005. The attribution is a
+      literature citation, not stated in Lean.
+  - title: "On Stephan's conjectures concerning Pascal triangle modulo 2 and their polynomial generalization"
+    authors:
+      - "V. Shevelev"
+    id: "arXiv:1011.6083"
+    type: paper
+    location: "https://arxiv.org/abs/1011.6083"
+    relationship: background
+    note: >-
+      arXiv:1011.6083v4 (2012; v1, 2010, whose arXiv metadata omits "and their
+      polynomial generalization"). Section 6, Theorem 2 gives the mod-2
+      polynomial analogue; it has no irreducible core and makes no
+      irreducibility claim.
+  - title: "Salem numbers and Pisot numbers via interlacing"
+    authors:
+      - "James McKee"
+      - "Chris Smyth"
+    id: "arXiv:1008.0731"
+    type: paper
+    location: "https://arxiv.org/abs/1008.0731"
+    relationship: background
+    note: >-
+      arXiv:1008.0731v2 (2010), Section 6.1 Lemma 6.1 and Section 6.2 Theorem
+      6.3: Salem's polynomials P_k(z) = (z^k A(z) - A*(z))/(z - 1) for a Pisot
+      minimal polynomial A(z) illuminate the unit-circle non-real roots of the
+      consecutive-block cores G_{D_m}(-z) (with A(z) = z - 2). Background
+      context only; not part of the 13 Lean theorems.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Proved in Lean 4 + Mathlib with standard axioms only (zero sorry in
+    Solution.lean and the PascalRowsModThreeIrreducibleCore library, zero
+    native_decide). Coverage by this package's Palomar comparison: all 5
+    main theorems and 8 supporting statements (13 comparison targets) in
+    Challenge.lean are proved in Solution.lean and
+    backed by PascalRowsModThreeIrreducibleCore/*.lean, with 95 standalone
+    axiom queries in PascalRowsModThreeIrreducibleCore/Verify.lean. The
+    listed values n = 8, 20, 24, ... and the literature attributions are
+    outside Lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with cloud Lean 4 kernel checking (lake build, PascalRowsModThreeIrreducibleCore/Verify.lean), with independent Palomar Comparator verification running after submission; specific AI model identities/versions are unrecorded in sanitized reader exports (where models is empty), and raw prompt/session transcripts are omitted from this public archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine and cloud build VM"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out mathematical proof drafting and Lean 4 formalization, while mechanical proof checking was performed by the Lean 4 kernel and independent Palomar Comparator verification runs after submission."
+    - method: agent
+      models: []
+      framework: "AI systems (statement-fidelity audit)"
+      tool_setup: "Automated statement-fidelity review workflow against the Lean 4 kernel fidelity packet and informal claim ledger; raw prompt/session transcripts are omitted from this public archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Automated statement-fidelity review mapped the Lean 4 kernel specification against the informal claims."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the repository without manually authoring or refereeing the proofs; automated AI systems handled proof drafting, Lean 4 formalization, and statement-fidelity review (recorded separately in the two methods entries above), while the Lean 4 kernel (lake build and PascalRowsModThreeIrreducibleCore/Verify.lean axiom checks) performed mechanical proof checking and independent Palomar Comparator verification runs after submission. Raw prompt/session logs are omitted from this public archive. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on the 13 comparison targets (5 main theorems and 8 supporting statements). Challenge.lean defines G_D explicitly, and B_eq_prod_mul_G pins it down as B_n divided by the digit-1 factors. Residues C(n,k) mod 3 are natural-number remainders cast to Q, and G is defined with the scalar C (1/2) over Q, where division is exact. The listed values n = 8, 20, 24, ... and the literature attributions (Mathonet, Rigo, Stipulanti and Zenaidi; Shevelev) are outside Lean scope."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: >-
+    Exposes 13 comparison target specifications (5 main theorems and 8
+    supporting statements) in Challenge.lean (which
+    intentionally holds Palomar Comparator sorry placeholders) proved in
+    Solution.lean and the PascalRowsModThreeIrreducibleCore library (zero
+    sorry, zero native_decide, standard axioms only); comparator.json
+    restricts all 13 comparison targets to the standard axioms, and Palomar
+    submission and Comparator verification of Solution.lean against
+    Challenge.lean are pending. An automated statement-fidelity assessment
+    mapped the 13 formal Lean comparison targets and 3 trusted definitions
+    against their informal statements; the pinned
+    PascalRowsModThreeIrreducibleCore/fidelity.json records the
+    claim-mapping ledger and nonvacuity witnesses backed by
+    PascalRowsModThreeIrreducibleCore/Sanity.lean. No human mathematician
+    has yet refereed the proof.
+
+alignment:
+  namespace: "PascalRowsModThreeIrreducibleCore"
+  theorems:
+    - name: "B_eq_prod_mul_G"
+      informal: "For every n, with O and D the places of the base-3 digits 1 and 2 of n, B_n = (prod_{i in O} (1 + x^(3^i))) * G_D."
+    - name: "G_empty"
+      informal: "With no digit 2, the core is G_{} = 1."
+    - name: "G_singleton"
+      informal: "With one digit 2 at place i, the core is G_{i} = (1 + x^(3^i))^2."
+    - name: "G_monic"
+      informal: "Every core polynomial G_D is monic."
+    - name: "G_natDegree"
+      informal: "The core G_D has degree 2 * sum_{i in D} 3^i."
+    - name: "G_irreducible"
+      informal: "When D has at least two elements, G_D is irreducible over Q."
+    - name: "one_add_X_pow_eq_prod_cyclotomic"
+      informal: "For every i, 1 + x^(3^i) is the product of the cyclotomic polynomials Phi_(2*3^j) for j = 0, ..., i."
+    - name: "cyclotomic_irreducible"
+      informal: "Each cyclotomic polynomial Phi_(2*3^j) is irreducible over Q."
+    - name: "cyclotomic_factor_injective"
+      informal: "The cyclotomic polynomials Phi_(2*3^j) for j = 0, 1, 2, ... are pairwise distinct."
+    - name: "B_eq_prod_cyclotomic_mul_G"
+      informal: "For every n, B_n = (prod_{i in O} prod_{j=0}^{i} Phi_(2*3^j)) * G_D, the complete factorization of B_n over Q."
+    - name: "B_natDegree"
+      informal: "For every n, B_n has degree exactly n."
+    - name: "B_irreducible_iff"
+      informal: "B_n is irreducible over Q exactly when n = 1, or n has no ternary digit 1 and at least two ternary digits 2."
+    - name: "G_real_roots"
+      informal: "When D has at least two elements, G_D has exactly two real roots r < s < 0, both simple, with r * s = 1."
+
+acknowledgements: "Built on Lean 4 and Mathlib."

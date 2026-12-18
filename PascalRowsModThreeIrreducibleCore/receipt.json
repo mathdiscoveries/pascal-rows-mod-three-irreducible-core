@@ -1,0 +1,889 @@
+{
+  "status": "PASS",
+  "verify_file": "PascalRowsModThreeIrreducibleCore/Verify.lean",
+  "print_axioms_statements": 95,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "PascalRowsModThreeIrreducibleCore.B",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 67,
+      "kind": "junk_value_api",
+      "declaration": "PascalRowsModThreeIrreducibleCore.B_natDegree",
+      "api": ".natDegree",
+      "snippet": "theorem B_natDegree (n : ℕ) : (B n).natDegree = n",
+      "details": [
+        ".natDegree",
+        "Polynomial.natDegree"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 27,
+      "kind": "division_operator",
+      "declaration": "PascalRowsModThreeIrreducibleCore.G",
+      "snippet": "C (1 / 2 : ℚ) * (3 * ∏ i ∈ D, (1 + X ^ 3 ^ i + (X ^ 3 ^ i) ^ 2) -",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 28,
+      "kind": "nat_truncating_sub",
+      "declaration": "PascalRowsModThreeIrreducibleCore.G",
+      "snippet": "∏ i ∈ D, (1 - X ^ 3 ^ i + (X ^ 3 ^ i) ^ 2))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 45,
+      "kind": "junk_value_api",
+      "declaration": "PascalRowsModThreeIrreducibleCore.G_natDegree",
+      "api": ".natDegree",
+      "snippet": "theorem G_natDegree (D : Finset ℕ) : (G D).natDegree = 2 * ∑ i ∈ D, 3 ^ i",
+      "details": [
+        ".natDegree",
+        "Polynomial.natDegree"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 13,
+    "exact_lean_claims": 13,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 13,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "PascalRowsModThreeIrreducibleCore",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "PascalRowsModThreeIrreducibleCore/Sanity.lean",
+  "source_files": 7,
+  "sources_sha256": "a46127215761295648423a7c750157b5a60908bcc15f08223d4ce42decd09be5",
+  "per_file_sha256": {
+    "PascalRowsModThreeIrreducibleCore.lean": "82036a67797ee1cc0a6776fbb1afcd6a77c266b5cca561cd390af78118854d22",
+    "PascalRowsModThreeIrreducibleCore/Defs.lean": "3f008370ea8ccd436d20290643155b5330a453e65d38ca541b38adaccc67a3eb",
+    "PascalRowsModThreeIrreducibleCore/Factor.lean": "7b533943c7a027376acb99899f8147a6c70d5a04f2b77a86139088d2c063547d",
+    "PascalRowsModThreeIrreducibleCore/Irreducible.lean": "f80f7f9ef4565d383c97245ed47a2f61bab8229f18cac154960ccfe6380f487a",
+    "PascalRowsModThreeIrreducibleCore/RealRoots.lean": "a0fe64a748969e9dbd72f2e2d5441225f3a9ae8e621945aeb9d17d14eb232d7c",
+    "PascalRowsModThreeIrreducibleCore/Sanity.lean": "4bdc291c92a3cc7c78ccf6bccae92a98ae81188a8e4ea11d3778fe9dbbfa27a8",
+    "PascalRowsModThreeIrreducibleCore/Verify.lean": "ae8be74572d6a930e8b8f2c7c5721382c461d6cc4db3044712a461d31d392110"
+  },
+  "inputs_sha256": {
+    "PascalRowsModThreeIrreducibleCore/Verify.lean": "ae8be74572d6a930e8b8f2c7c5721382c461d6cc4db3044712a461d31d392110",
+    "PascalRowsModThreeIrreducibleCore.lean": "82036a67797ee1cc0a6776fbb1afcd6a77c266b5cca561cd390af78118854d22",
+    "PascalRowsModThreeIrreducibleCore/Defs.lean": "3f008370ea8ccd436d20290643155b5330a453e65d38ca541b38adaccc67a3eb",
+    "PascalRowsModThreeIrreducibleCore/Factor.lean": "7b533943c7a027376acb99899f8147a6c70d5a04f2b77a86139088d2c063547d",
+    "PascalRowsModThreeIrreducibleCore/Irreducible.lean": "f80f7f9ef4565d383c97245ed47a2f61bab8229f18cac154960ccfe6380f487a",
+    "PascalRowsModThreeIrreducibleCore/RealRoots.lean": "a0fe64a748969e9dbd72f2e2d5441225f3a9ae8e621945aeb9d17d14eb232d7c",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "ee3538e149852360081f11634de15f003fd8230a186be9f604030161a739feb0"
+  },
+  "per_file_code_signatures": {
+    "PascalRowsModThreeIrreducibleCore.lean": {
+      "code_sha256": "10af945cccc642a78f7a95e2d73d4cea4a2acfff02a7ec7badcf0d1e6669a656",
+      "code_lines": 5,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PascalRowsModThreeIrreducibleCore/Defs.lean": {
+      "code_sha256": "025163c9f1fd7cf8f0b0327a5d16edde6ead401c3a04e904b36e9b0c7554bac4",
+      "code_lines": 13,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PascalRowsModThreeIrreducibleCore/Factor.lean": {
+      "code_sha256": "ffc8239f280037db6a1e8760bc2b7f2d24f2644cc835c1971a869094a2f54404",
+      "code_lines": 344,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "mod_doc"
+        ],
+        [
+          140,
+          false,
+          "mod_doc"
+        ],
+        [
+          142,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "mod_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "mod_doc"
+        ],
+        [
+          297,
+          false,
+          "mod_doc"
+        ],
+        [
+          313,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PascalRowsModThreeIrreducibleCore/Irreducible.lean": {
+      "code_sha256": "4521da29d90468c91804ab17e7fe036e08ea4a9bb7109b54bc056c7edd8784b3",
+      "code_lines": 185,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "mod_doc"
+        ],
+        [
+          62,
+          false,
+          "mod_doc"
+        ],
+        [
+          80,
+          false,
+          "mod_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "mod_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PascalRowsModThreeIrreducibleCore/RealRoots.lean": {
+      "code_sha256": "23845c1aafe6c04e7cd4b2a52c2c28df86086221d832cd6caf05cab11284fefc",
+      "code_lines": 177,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PascalRowsModThreeIrreducibleCore/Sanity.lean": {
+      "code_sha256": "a1f128fc1a09ede04101f37e8ba50a20b21e139b90efdb34327aabb9050bba9e",
+      "code_lines": 29,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PascalRowsModThreeIrreducibleCore/Verify.lean": {
+      "code_sha256": "c5582097c3561641ce22dbebe89d0b63e9186dde2efea6668ce65db114071d06",
+      "code_lines": 97,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "ee3538e149852360081f11634de15f003fd8230a186be9f604030161a739feb0",
+    "lakefile.toml": "288e951728e68f3c0aa5870562a724b882aeb845fd71929fbfa0e338db5345b2"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "PascalRowsModThreeIrreducibleCore.G_irreducible_nonvacuous",
+      "PascalRowsModThreeIrreducibleCore.G_range_two_irreducible",
+      "PascalRowsModThreeIrreducibleCore.G_real_roots_nonvacuous",
+      "PascalRowsModThreeIrreducibleCore.zero_mem_places_five_two",
+      "PascalRowsModThreeIrreducibleCore.B_one_irreducible",
+      "PascalRowsModThreeIrreducibleCore.one_not_mem_places_five_two",
+      "PascalRowsModThreeIrreducibleCore.B_three_natDegree_ne_two",
+      "PascalRowsModThreeIrreducibleCore.G_range_two_ne_one",
+      "PascalRowsModThreeIrreducibleCore.G_range_two_real_roots",
+      "PascalRowsModThreeIrreducibleCore.G_empty_not_irreducible"
+    ],
+    "nonvacuous_witnesses": 2,
+    "positive_tests": 4,
+    "negative_tests": 4,
+    "errors": []
+  },
+  "declarations_verified": 95,
+  "axioms_stdout_sha256": "f67c508255f47e40924d13a9bad62b03a0441d644a904bea7d2c2c2ec7668e5a",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "PascalRowsModThreeIrreducibleCore.B_eq_Bc": "∀ (n : Nat), Eq (PascalRowsModThreeIrreducibleCore.B n) (PascalRowsModThreeIrreducibleCore.Bc 1 n)",
+      "PascalRowsModThreeIrreducibleCore.coeff_Bc": "∀ (c n k : Nat),   Eq (Finsupp.instFunLike.coe (PascalRowsModThreeIrreducibleCore.Bc c n).coeff k)     (instHMod.hMod (instHMul.hMul c (n.choose k)) 3).cast",
+      "PascalRowsModThreeIrreducibleCore.lucas3": "∀ (c m r k : Nat),   instLTNat.lt r 3 →     Eq (instHMod.hMod (instHMul.hMul c ((instHAdd.hAdd (instHMul.hMul 3 m) r).choose k)) 3)       (instHMod.hMod (instHMul.hMul c (instHMul.hMul (r.choose (instHMod.hMod k 3)) (m.choose (instHDiv.hDiv k 3)))) 3)",
+      "PascalRowsModThreeIrreducibleCore.coeff_X_pow_mul_expand": "∀ (f : Polynomial Rat) {j s : Nat} (q : Nat),   instLTNat.lt j 3 →     instLTNat.lt s 3 →       Eq         (Finsupp.instFunLike.coe           (instHMul.hMul (instHPow.hPow Polynomial.X j) (AlgHom.funLike.coe (Polynomial.expand Rat 3) f)).coeff           (instHAdd.hAdd (instHMul.hMul 3 q) s))         (ite (Eq s j) (Finsupp.instFunLike.coe f.coeff q) 0)",
+      "PascalRowsModThreeIrreducibleCore.Bc_rec": "∀ (c m r : Nat),   instLTNat.lt r 3 →     Eq (PascalRowsModThreeIrreducibleCore.Bc c (instHAdd.hAdd (instHMul.hMul 3 m) r))       ((Finset.range (instHAdd.hAdd r 1)).sum fun j =>         instHMul.hMul (instHPow.hPow Polynomial.X j)           (AlgHom.funLike.coe (Polynomial.expand Rat 3)             (PascalRowsModThreeIrreducibleCore.Bc (instHMul.hMul c (r.choose j)) m)))",
+      "PascalRowsModThreeIrreducibleCore.Bc_rec0": "∀ (c m : Nat),   Eq (PascalRowsModThreeIrreducibleCore.Bc c (instHAdd.hAdd (instHMul.hMul 3 m) 0))     (AlgHom.funLike.coe (Polynomial.expand Rat 3) (PascalRowsModThreeIrreducibleCore.Bc c m))",
+      "PascalRowsModThreeIrreducibleCore.Bc_rec1": "∀ (c m : Nat),   Eq (PascalRowsModThreeIrreducibleCore.Bc c (instHAdd.hAdd (instHMul.hMul 3 m) 1))     (instHMul.hMul (instHAdd.hAdd 1 Polynomial.X)       (AlgHom.funLike.coe (Polynomial.expand Rat 3) (PascalRowsModThreeIrreducibleCore.Bc c m)))",
+      "PascalRowsModThreeIrreducibleCore.Bc_rec2": "∀ (c m : Nat),   Eq (PascalRowsModThreeIrreducibleCore.Bc c (instHAdd.hAdd (instHMul.hMul 3 m) 2))     (instHAdd.hAdd       (instHMul.hMul (instHAdd.hAdd 1 (instHPow.hPow Polynomial.X 2))         (AlgHom.funLike.coe (Polynomial.expand Rat 3) (PascalRowsModThreeIrreducibleCore.Bc c m)))       (instHMul.hMul Polynomial.X         (AlgHom.funLike.coe (Polynomial.expand Rat 3) (PascalRowsModThreeIrreducibleCore.Bc (instHMul.hMul c 2) m))))",
+      "PascalRowsModThreeIrreducibleCore.Bc_four": "∀ (n : Nat), Eq (PascalRowsModThreeIrreducibleCore.Bc 4 n) (PascalRowsModThreeIrreducibleCore.Bc 1 n)",
+      "PascalRowsModThreeIrreducibleCore.Bc1_rec2": "∀ (m : Nat),   Eq (PascalRowsModThreeIrreducibleCore.Bc 1 (instHAdd.hAdd (instHMul.hMul 3 m) 2))     (instHAdd.hAdd       (instHMul.hMul (instHAdd.hAdd 1 (instHPow.hPow Polynomial.X 2))         (AlgHom.funLike.coe (Polynomial.expand Rat 3) (PascalRowsModThreeIrreducibleCore.Bc 1 m)))       (instHMul.hMul Polynomial.X         (AlgHom.funLike.coe (Polynomial.expand Rat 3) (PascalRowsModThreeIrreducibleCore.Bc 2 m))))",
+      "PascalRowsModThreeIrreducibleCore.Bc2_rec2": "∀ (m : Nat),   Eq (PascalRowsModThreeIrreducibleCore.Bc 2 (instHAdd.hAdd (instHMul.hMul 3 m) 2))     (instHAdd.hAdd       (instHMul.hMul (instHAdd.hAdd 1 (instHPow.hPow Polynomial.X 2))         (AlgHom.funLike.coe (Polynomial.expand Rat 3) (PascalRowsModThreeIrreducibleCore.Bc 2 m)))       (instHMul.hMul Polynomial.X         (AlgHom.funLike.coe (Polynomial.expand Rat 3) (PascalRowsModThreeIrreducibleCore.Bc 1 m))))",
+      "PascalRowsModThreeIrreducibleCore.mem_places": "∀ {n d i : Nat},   Ne d 0 →     Iff (SetLike.instMembership.mem (PascalRowsModThreeIrreducibleCore.places n d) i)       (Eq (instHMod.hMod (instHDiv.hDiv n (instHPow.hPow 3 i)) 3) d)",
+      "PascalRowsModThreeIrreducibleCore.div_three_pow_succ": "∀ (m r j : Nat),   instLTNat.lt r 3 →     Eq (instHDiv.hDiv (instHAdd.hAdd (instHMul.hMul 3 m) r) (instHPow.hPow 3 (instHAdd.hAdd j 1)))       (instHDiv.hDiv m (instHPow.hPow 3 j))",
+      "PascalRowsModThreeIrreducibleCore.places_three_mul_add": "∀ (m r d : Nat),   instLTNat.lt r 3 →     Ne d 0 →       Ne r d →         Eq (PascalRowsModThreeIrreducibleCore.places (instHAdd.hAdd (instHMul.hMul 3 m) r) d)           (Finset.image (fun x => instHAdd.hAdd x 1) (PascalRowsModThreeIrreducibleCore.places m d))",
+      "PascalRowsModThreeIrreducibleCore.places_three_mul_add_self": "∀ (m d : Nat),   Ne d 0 →     instLTNat.lt d 3 →       Eq (PascalRowsModThreeIrreducibleCore.places (instHAdd.hAdd (instHMul.hMul 3 m) d) d)         (Finset.instInsert.insert 0           (Finset.image (fun x => instHAdd.hAdd x 1) (PascalRowsModThreeIrreducibleCore.places m d)))",
+      "PascalRowsModThreeIrreducibleCore.zero_notMem_image": "∀ (D : Finset Nat), Not (SetLike.instMembership.mem (Finset.image (fun x => instHAdd.hAdd x 1) D) 0)",
+      "PascalRowsModThreeIrreducibleCore.injOn_succ": "∀ (D : Finset Nat), Set.InjOn (fun x => instHAdd.hAdd x 1) (Finset.instSetLike.coe D)",
+      "PascalRowsModThreeIrreducibleCore.expand_y": "∀ (R : Type u_1) [inst : CommRing R] (i : Nat),   Eq (AlgHom.funLike.coe (Polynomial.expand R 3) (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)))     (instHPow.hPow Polynomial.X (instHPow.hPow 3 (instHAdd.hAdd i 1)))",
+      "PascalRowsModThreeIrreducibleCore.expand_s": "∀ (R : Type u_1) [inst : CommRing R] (i : Nat),   Eq     (AlgHom.funLike.coe (Polynomial.expand R 3)       (instHAdd.hAdd (instHAdd.hAdd 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)))         (instHPow.hPow (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)) 2)))     (instHAdd.hAdd (instHAdd.hAdd 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 (instHAdd.hAdd i 1))))       (instHPow.hPow (instHPow.hPow Polynomial.X (instHPow.hPow 3 (instHAdd.hAdd i 1))) 2))",
+      "PascalRowsModThreeIrreducibleCore.expand_t": "∀ (R : Type u_1) [inst : CommRing R] (i : Nat),   Eq     (AlgHom.funLike.coe (Polynomial.expand R 3)       (instHAdd.hAdd (instHSub.hSub 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)))         (instHPow.hPow (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)) 2)))     (instHAdd.hAdd (instHSub.hSub 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 (instHAdd.hAdd i 1))))       (instHPow.hPow (instHPow.hPow Polynomial.X (instHPow.hPow 3 (instHAdd.hAdd i 1))) 2))",
+      "PascalRowsModThreeIrreducibleCore.expand_o": "∀ (R : Type u_1) [inst : CommRing R] (i : Nat),   Eq (AlgHom.funLike.coe (Polynomial.expand R 3) (instHAdd.hAdd 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 i))))     (instHAdd.hAdd 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 (instHAdd.hAdd i 1))))",
+      "PascalRowsModThreeIrreducibleCore.expand_sProd": "∀ (R : Type u_1) [inst : CommRing R] (D : Finset Nat),   Eq (AlgHom.funLike.coe (Polynomial.expand R 3) (PascalRowsModThreeIrreducibleCore.sProd R D))     (PascalRowsModThreeIrreducibleCore.sProd R (Finset.image (fun x => instHAdd.hAdd x 1) D))",
+      "PascalRowsModThreeIrreducibleCore.expand_tProd": "∀ (R : Type u_1) [inst : CommRing R] (D : Finset Nat),   Eq (AlgHom.funLike.coe (Polynomial.expand R 3) (PascalRowsModThreeIrreducibleCore.tProd R D))     (PascalRowsModThreeIrreducibleCore.tProd R (Finset.image (fun x => instHAdd.hAdd x 1) D))",
+      "PascalRowsModThreeIrreducibleCore.expand_oProd": "∀ (R : Type u_1) [inst : CommRing R] (O : Finset Nat),   Eq (AlgHom.funLike.coe (Polynomial.expand R 3) (PascalRowsModThreeIrreducibleCore.oProd R O))     (PascalRowsModThreeIrreducibleCore.oProd R (Finset.image (fun x => instHAdd.hAdd x 1) O))",
+      "PascalRowsModThreeIrreducibleCore.sProd_insert": "∀ (R : Type u_1) [inst : CommRing R] (a : Nat) (D : Finset Nat),   Not (SetLike.instMembership.mem D a) →     Eq (PascalRowsModThreeIrreducibleCore.sProd R (Finset.instInsert.insert a D))       (instHMul.hMul         (instHAdd.hAdd (instHAdd.hAdd 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 a)))           (instHPow.hPow (instHPow.hPow Polynomial.X (instHPow.hPow 3 a)) 2))         (PascalRowsModThreeIrreducibleCore.sProd R D))",
+      "PascalRowsModThreeIrreducibleCore.tProd_insert": "∀ (R : Type u_1) [inst : CommRing R] (a : Nat) (D : Finset Nat),   Not (SetLike.instMembership.mem D a) →     Eq (PascalRowsModThreeIrreducibleCore.tProd R (Finset.instInsert.insert a D))       (instHMul.hMul         (instHAdd.hAdd (instHSub.hSub 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 a)))           (instHPow.hPow (instHPow.hPow Polynomial.X (instHPow.hPow 3 a)) 2))         (PascalRowsModThreeIrreducibleCore.tProd R D))",
+      "PascalRowsModThreeIrreducibleCore.sProd_insert_zero": "∀ (R : Type u_1) [inst : CommRing R] (D : Finset Nat),   Eq     (PascalRowsModThreeIrreducibleCore.sProd R       (Finset.instInsert.insert 0 (Finset.image (fun x => instHAdd.hAdd x 1) D)))     (instHMul.hMul (instHAdd.hAdd (instHAdd.hAdd 1 Polynomial.X) (instHPow.hPow Polynomial.X 2))       (PascalRowsModThreeIrreducibleCore.sProd R (Finset.image (fun x => instHAdd.hAdd x 1) D)))",
+      "PascalRowsModThreeIrreducibleCore.tProd_insert_zero": "∀ (R : Type u_1) [inst : CommRing R] (D : Finset Nat),   Eq     (PascalRowsModThreeIrreducibleCore.tProd R       (Finset.instInsert.insert 0 (Finset.image (fun x => instHAdd.hAdd x 1) D)))     (instHMul.hMul (instHAdd.hAdd (instHSub.hSub 1 Polynomial.X) (instHPow.hPow Polynomial.X 2))       (PascalRowsModThreeIrreducibleCore.tProd R (Finset.image (fun x => instHAdd.hAdd x 1) D)))",
+      "PascalRowsModThreeIrreducibleCore.oProd_insert_zero": "∀ (R : Type u_1) [inst : CommRing R] (O : Finset Nat),   Eq     (PascalRowsModThreeIrreducibleCore.oProd R       (Finset.instInsert.insert 0 (Finset.image (fun x => instHAdd.hAdd x 1) O)))     (instHMul.hMul (instHAdd.hAdd 1 Polynomial.X)       (PascalRowsModThreeIrreducibleCore.oProd R (Finset.image (fun x => instHAdd.hAdd x 1) O)))",
+      "PascalRowsModThreeIrreducibleCore.G_def": "∀ (D : Finset Nat),   Eq (PascalRowsModThreeIrreducibleCore.G D)     (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C (1 / 2))       (instHSub.hSub (instHMul.hMul 3 (PascalRowsModThreeIrreducibleCore.sProd Rat D))         (PascalRowsModThreeIrreducibleCore.tProd Rat D)))",
+      "PascalRowsModThreeIrreducibleCore.Gt_def": "∀ (D : Finset Nat),   Eq (PascalRowsModThreeIrreducibleCore.Gt D)     (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C (1 / 2))       (instHAdd.hAdd (instHMul.hMul 3 (PascalRowsModThreeIrreducibleCore.sProd Rat D))         (PascalRowsModThreeIrreducibleCore.tProd Rat D)))",
+      "PascalRowsModThreeIrreducibleCore.C_half_mul_two": "Eq (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C (1 / 2)) 2) 1",
+      "PascalRowsModThreeIrreducibleCore.expand_G": "∀ (D : Finset Nat),   Eq (AlgHom.funLike.coe (Polynomial.expand Rat 3) (PascalRowsModThreeIrreducibleCore.G D))     (PascalRowsModThreeIrreducibleCore.G (Finset.image (fun x => instHAdd.hAdd x 1) D))",
+      "PascalRowsModThreeIrreducibleCore.expand_Gt": "∀ (D : Finset Nat),   Eq (AlgHom.funLike.coe (Polynomial.expand Rat 3) (PascalRowsModThreeIrreducibleCore.Gt D))     (PascalRowsModThreeIrreducibleCore.Gt (Finset.image (fun x => instHAdd.hAdd x 1) D))",
+      "PascalRowsModThreeIrreducibleCore.G_empty": "Eq (PascalRowsModThreeIrreducibleCore.G Finset.instEmptyCollection.emptyCollection) 1",
+      "PascalRowsModThreeIrreducibleCore.G_singleton": "∀ (i : Nat),   Eq (PascalRowsModThreeIrreducibleCore.G (Finset.instSingleton.singleton i))     (instHPow.hPow (instHAdd.hAdd 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 i))) 2)",
+      "PascalRowsModThreeIrreducibleCore.places_zero": "∀ (d : Nat), Eq (PascalRowsModThreeIrreducibleCore.places 0 d) Finset.instEmptyCollection.emptyCollection",
+      "PascalRowsModThreeIrreducibleCore.Bc_factor": "∀ (n : Nat),   And     (Eq (PascalRowsModThreeIrreducibleCore.Bc 1 n)       (instHMul.hMul (PascalRowsModThreeIrreducibleCore.oProd Rat (PascalRowsModThreeIrreducibleCore.places n 1))         (PascalRowsModThreeIrreducibleCore.G (PascalRowsModThreeIrreducibleCore.places n 2))))     (Eq (PascalRowsModThreeIrreducibleCore.Bc 2 n)       (instHMul.hMul (PascalRowsModThreeIrreducibleCore.oProd Rat (PascalRowsModThreeIrreducibleCore.places n 1))         (PascalRowsModThreeIrreducibleCore.Gt (PascalRowsModThreeIrreducibleCore.places n 2))))",
+      "PascalRowsModThreeIrreducibleCore.B_eq_prod_mul_G": "∀ (n : Nat),   Eq (PascalRowsModThreeIrreducibleCore.B n)     (instHMul.hMul       ((PascalRowsModThreeIrreducibleCore.places n 1).prod fun i =>         instHAdd.hAdd 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)))       (PascalRowsModThreeIrreducibleCore.G (PascalRowsModThreeIrreducibleCore.places n 2)))",
+      "PascalRowsModThreeIrreducibleCore.monic_add_sq": "∀ {R : Type u_1} [inst : CommRing R] [Nontrivial R] {p : Polynomial R} {N : Nat},   instLTNat.lt 0 N →     instLENat.le p.natDegree N →       And (instHAdd.hAdd p (instHPow.hPow (instHPow.hPow Polynomial.X N) 2)).Monic         (Eq (instHAdd.hAdd p (instHPow.hPow (instHPow.hPow Polynomial.X N) 2)).natDegree (instHMul.hMul 2 N))",
+      "PascalRowsModThreeIrreducibleCore.s_monic": "∀ (i : Nat),   And     (instHAdd.hAdd (instHAdd.hAdd 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)))         (instHPow.hPow (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)) 2)).Monic     (Eq       (instHAdd.hAdd (instHAdd.hAdd 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)))           (instHPow.hPow (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)) 2)).natDegree       (instHMul.hMul 2 (instHPow.hPow 3 i)))",
+      "PascalRowsModThreeIrreducibleCore.t_monic": "∀ (i : Nat),   And     (instHAdd.hAdd (instHSub.hSub 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)))         (instHPow.hPow (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)) 2)).Monic     (Eq       (instHAdd.hAdd (instHSub.hSub 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)))           (instHPow.hPow (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)) 2)).natDegree       (instHMul.hMul 2 (instHPow.hPow 3 i)))",
+      "PascalRowsModThreeIrreducibleCore.sProd_monic": "∀ (D : Finset Nat), (PascalRowsModThreeIrreducibleCore.sProd Rat D).Monic",
+      "PascalRowsModThreeIrreducibleCore.tProd_monic": "∀ (D : Finset Nat), (PascalRowsModThreeIrreducibleCore.tProd Rat D).Monic",
+      "PascalRowsModThreeIrreducibleCore.sProd_natDegree": "∀ (D : Finset Nat),   Eq (PascalRowsModThreeIrreducibleCore.sProd Rat D).natDegree (D.sum fun i => instHMul.hMul 2 (instHPow.hPow 3 i))",
+      "PascalRowsModThreeIrreducibleCore.tProd_natDegree": "∀ (D : Finset Nat),   Eq (PascalRowsModThreeIrreducibleCore.tProd Rat D).natDegree (D.sum fun i => instHMul.hMul 2 (instHPow.hPow 3 i))",
+      "PascalRowsModThreeIrreducibleCore.G_eq": "∀ (D : Finset Nat),   Eq (PascalRowsModThreeIrreducibleCore.G D)     (instHAdd.hAdd (PascalRowsModThreeIrreducibleCore.sProd Rat D)       (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C (1 / 2))         (instHSub.hSub (PascalRowsModThreeIrreducibleCore.sProd Rat D)           (PascalRowsModThreeIrreducibleCore.tProd Rat D))))",
+      "PascalRowsModThreeIrreducibleCore.G_aux_lt": "∀ (D : Finset Nat),   WithBot.instPreorder.lt     (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C (1 / 2))         (instHSub.hSub (PascalRowsModThreeIrreducibleCore.sProd Rat D)           (PascalRowsModThreeIrreducibleCore.tProd Rat D))).degree     (PascalRowsModThreeIrreducibleCore.sProd Rat D).degree",
+      "PascalRowsModThreeIrreducibleCore.G_monic": "∀ (D : Finset Nat), (PascalRowsModThreeIrreducibleCore.G D).Monic",
+      "PascalRowsModThreeIrreducibleCore.G_natDegree": "∀ (D : Finset Nat),   Eq (PascalRowsModThreeIrreducibleCore.G D).natDegree (instHMul.hMul 2 (D.sum fun i => instHPow.hPow 3 i))",
+      "PascalRowsModThreeIrreducibleCore.expand_prod_cyc": "∀ (i : Nat),   Eq     (AlgHom.funLike.coe (Polynomial.expand Rat 3)       ((Finset.range (instHAdd.hAdd i 1)).prod fun j =>         Polynomial.cyclotomic (instHMul.hMul 2 (instHPow.hPow 3 j)) Rat))     ((Finset.range (instHAdd.hAdd i 2)).prod fun j => Polynomial.cyclotomic (instHMul.hMul 2 (instHPow.hPow 3 j)) Rat)",
+      "PascalRowsModThreeIrreducibleCore.one_add_X_pow_eq_prod_cyclotomic": "∀ (i : Nat),   Eq (instHAdd.hAdd 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)))     ((Finset.range (instHAdd.hAdd i 1)).prod fun j => Polynomial.cyclotomic (instHMul.hMul 2 (instHPow.hPow 3 j)) Rat)",
+      "PascalRowsModThreeIrreducibleCore.cyclotomic_irreducible": "∀ (j : Nat), Irreducible (Polynomial.cyclotomic (instHMul.hMul 2 (instHPow.hPow 3 j)) Rat)",
+      "PascalRowsModThreeIrreducibleCore.cyclotomic_factor_injective": "Function.Injective fun j => Polynomial.cyclotomic (instHMul.hMul 2 (instHPow.hPow 3 j)) Rat",
+      "PascalRowsModThreeIrreducibleCore.B_eq_prod_cyclotomic_mul_G": "∀ (n : Nat),   Eq (PascalRowsModThreeIrreducibleCore.B n)     (instHMul.hMul       ((PascalRowsModThreeIrreducibleCore.places n 1).prod fun i =>         (Finset.range (instHAdd.hAdd i 1)).prod fun j =>           Polynomial.cyclotomic (instHMul.hMul 2 (instHPow.hPow 3 j)) Rat)       (PascalRowsModThreeIrreducibleCore.G (PascalRowsModThreeIrreducibleCore.places n 2)))",
+      "PascalRowsModThreeIrreducibleCore.B_natDegree": "∀ (n : Nat), Eq (PascalRowsModThreeIrreducibleCore.B n).natDegree n",
+      "PascalRowsModThreeIrreducibleCore.exists_half": "∀ (D : Finset Nat),   Exists fun h =>     Eq (instHSub.hSub (PascalRowsModThreeIrreducibleCore.sProd Int D) (PascalRowsModThreeIrreducibleCore.tProd Int D))       (instHMul.hMul 2 h)",
+      "PascalRowsModThreeIrreducibleCore.hZ_spec": "∀ (D : Finset Nat),   Eq (instHSub.hSub (PascalRowsModThreeIrreducibleCore.sProd Int D) (PascalRowsModThreeIrreducibleCore.tProd Int D))     (instHMul.hMul 2 (PascalRowsModThreeIrreducibleCore.hZ D))",
+      "PascalRowsModThreeIrreducibleCore.two_mul_gZ": "∀ (D : Finset Nat),   Eq (instHMul.hMul 2 (PascalRowsModThreeIrreducibleCore.gZ D))     (instHSub.hSub (instHMul.hMul 3 (PascalRowsModThreeIrreducibleCore.sProd Int D))       (PascalRowsModThreeIrreducibleCore.tProd Int D))",
+      "PascalRowsModThreeIrreducibleCore.map_sProd": "∀ {R : Type u_1} {R' : Type u_2} [inst : CommRing R] [inst_1 : CommRing R'] (f : RingHom R R') (D : Finset Nat),   Eq (Polynomial.map f (PascalRowsModThreeIrreducibleCore.sProd R D)) (PascalRowsModThreeIrreducibleCore.sProd R' D)",
+      "PascalRowsModThreeIrreducibleCore.map_tProd": "∀ {R : Type u_1} {R' : Type u_2} [inst : CommRing R] [inst_1 : CommRing R'] (f : RingHom R R') (D : Finset Nat),   Eq (Polynomial.map f (PascalRowsModThreeIrreducibleCore.tProd R D)) (PascalRowsModThreeIrreducibleCore.tProd R' D)",
+      "PascalRowsModThreeIrreducibleCore.map_gZ": "∀ (D : Finset Nat),   Eq (Polynomial.map (Int.castRingHom Rat) (PascalRowsModThreeIrreducibleCore.gZ D))     (PascalRowsModThreeIrreducibleCore.G D)",
+      "PascalRowsModThreeIrreducibleCore.gZ_monic": "∀ (D : Finset Nat), (PascalRowsModThreeIrreducibleCore.gZ D).Monic",
+      "PascalRowsModThreeIrreducibleCore.gZ_natDegree": "∀ (D : Finset Nat),   Eq (PascalRowsModThreeIrreducibleCore.gZ D).natDegree (instHMul.hMul 2 (D.sum fun i => instHPow.hPow 3 i))",
+      "PascalRowsModThreeIrreducibleCore.three_eq_zero": "Eq 3 0",
+      "PascalRowsModThreeIrreducibleCore.t_mod": "∀ (i : Nat),   Eq     (instHAdd.hAdd (instHSub.hSub 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)))       (instHPow.hPow (instHPow.hPow Polynomial.X (instHPow.hPow 3 i)) 2))     (instHPow.hPow (instHAdd.hAdd 1 Polynomial.X) (instHMul.hMul 2 (instHPow.hPow 3 i)))",
+      "PascalRowsModThreeIrreducibleCore.map_gZ_zmod": "∀ (D : Finset Nat),   Eq (Polynomial.map (Int.castRingHom (ZMod 3)) (PascalRowsModThreeIrreducibleCore.gZ D))     (instHPow.hPow (instHAdd.hAdd 1 Polynomial.X) (instHMul.hMul 2 (D.sum fun i => instHPow.hPow 3 i)))",
+      "PascalRowsModThreeIrreducibleCore.neg_one_pow_three_pow": "∀ (i : Nat), Eq (instHPow.hPow (-1) (instHPow.hPow 3 i)) (-1)",
+      "PascalRowsModThreeIrreducibleCore.eval_sProd": "∀ (D : Finset Nat), Eq (Polynomial.eval (-1) (PascalRowsModThreeIrreducibleCore.sProd Int D)) 1",
+      "PascalRowsModThreeIrreducibleCore.eval_tProd": "∀ (D : Finset Nat), Eq (Polynomial.eval (-1) (PascalRowsModThreeIrreducibleCore.tProd Int D)) (instHPow.hPow 3 D.card)",
+      "PascalRowsModThreeIrreducibleCore.two_mul_gZ_eval": "∀ (D : Finset Nat),   Eq (instHMul.hMul 2 (Polynomial.eval (-1) (PascalRowsModThreeIrreducibleCore.gZ D)))     (instHSub.hSub 3 (instHPow.hPow 3 D.card))",
+      "PascalRowsModThreeIrreducibleCore.taylor_one_add_X": "Eq (LinearMap.instFunLike.coe (Polynomial.taylor (-1)) (instHAdd.hAdd 1 Polynomial.X)) Polynomial.X",
+      "PascalRowsModThreeIrreducibleCore.mem_span_three_of_cast": "∀ {a : Int},   Eq (RingHom.instFunLike.coe (Int.castRingHom (ZMod 3)) a) 0 →     SetLike.instMembership.mem (Ideal.span (Set.instSingletonSet.singleton 3)) a",
+      "PascalRowsModThreeIrreducibleCore.shift_isEisenstein": "∀ (D : Finset Nat),   instLENat.le 2 D.card →     (LinearMap.instFunLike.coe (Polynomial.taylor (-1)) (PascalRowsModThreeIrreducibleCore.gZ D)).IsEisensteinAt       (Ideal.span (Set.instSingletonSet.singleton 3))",
+      "PascalRowsModThreeIrreducibleCore.G_irreducible": "∀ (D : Finset Nat), instLENat.le 2 D.card → Irreducible (PascalRowsModThreeIrreducibleCore.G D)",
+      "PascalRowsModThreeIrreducibleCore.natDegree_one_add_X_pow": "∀ (n : Nat), Eq (instHAdd.hAdd 1 (instHPow.hPow Polynomial.X n)).natDegree n",
+      "PascalRowsModThreeIrreducibleCore.natDegree_one_add_X": "Eq (instHAdd.hAdd 1 Polynomial.X).natDegree 1",
+      "PascalRowsModThreeIrreducibleCore.not_isUnit_one_add_X_pow": "∀ (i : Nat), Not (IsUnit (instHAdd.hAdd 1 (instHPow.hPow Polynomial.X (instHPow.hPow 3 i))))",
+      "PascalRowsModThreeIrreducibleCore.B_irreducible_iff": "∀ (n : Nat),   Iff (Irreducible (PascalRowsModThreeIrreducibleCore.B n))     (Or (Eq n 1)       (And (Eq (PascalRowsModThreeIrreducibleCore.places n 1) Finset.instEmptyCollection.emptyCollection)         (instLENat.le 2 (PascalRowsModThreeIrreducibleCore.places n 2).card)))",
+      "PascalRowsModThreeIrreducibleCore.quad_minus_pos": "∀ (y : Real), Real.instLT.lt 0 (instHAdd.hAdd (instHSub.hSub 1 y) (instHPow.hPow y 2))",
+      "PascalRowsModThreeIrreducibleCore.quad_plus_pos": "∀ (y : Real), Real.instLT.lt 0 (instHAdd.hAdd (instHAdd.hAdd 1 y) (instHPow.hPow y 2))",
+      "PascalRowsModThreeIrreducibleCore.three_pow_odd": "∀ (i : Nat), Odd (instHPow.hPow 3 i)",
+      "PascalRowsModThreeIrreducibleCore.eval_G_map": "∀ (D : Finset Nat) (x : Real),   Eq     (Polynomial.eval x       (Polynomial.map (DivisionRing.toRatAlgebra.algebraMap Rat Real) (PascalRowsModThreeIrreducibleCore.G D)))     (instHDiv.hDiv (PascalRowsModThreeIrreducibleCore.gR D x) 2)",
+      "PascalRowsModThreeIrreducibleCore.gR_pos": "∀ {x : Real}, Real.instLE.le 0 x → ∀ (D : Finset Nat), Real.instLT.lt 0 (PascalRowsModThreeIrreducibleCore.gR D x)",
+      "PascalRowsModThreeIrreducibleCore.gR_neg_one": "∀ (D : Finset Nat), Eq (PascalRowsModThreeIrreducibleCore.gR D (-1)) (instHSub.hSub 3 (instHPow.hPow 3 D.card))",
+      "PascalRowsModThreeIrreducibleCore.gR_neg_one_lt": "∀ (D : Finset Nat), instLENat.le 2 D.card → Real.instLT.lt (PascalRowsModThreeIrreducibleCore.gR D (-1)) 0",
+      "PascalRowsModThreeIrreducibleCore.palin_plus": "∀ {y : Real},   Ne y 0 →     Eq (instHAdd.hAdd (instHAdd.hAdd 1 y) (instHPow.hPow y 2))       (instHMul.hMul (instHPow.hPow y 2)         (instHAdd.hAdd (instHAdd.hAdd 1 (Real.instInv.inv y)) (instHPow.hPow (Real.instInv.inv y) 2)))",
+      "PascalRowsModThreeIrreducibleCore.palin_minus": "∀ {y : Real},   Ne y 0 →     Eq (instHAdd.hAdd (instHSub.hSub 1 y) (instHPow.hPow y 2))       (instHMul.hMul (instHPow.hPow y 2)         (instHAdd.hAdd (instHSub.hSub 1 (Real.instInv.inv y)) (instHPow.hPow (Real.instInv.inv y) 2)))",
+      "PascalRowsModThreeIrreducibleCore.gR_inv": "∀ {x : Real},   Ne x 0 →     ∀ (D : Finset Nat),       Eq (PascalRowsModThreeIrreducibleCore.gR D x)         (instHMul.hMul (D.prod fun i => instHPow.hPow (instHPow.hPow x (instHPow.hPow 3 i)) 2)           (PascalRowsModThreeIrreducibleCore.gR D (Real.instInv.inv x)))",
+      "PascalRowsModThreeIrreducibleCore.gR_neg": "∀ (D : Finset Nat) (t : Real),   Eq (PascalRowsModThreeIrreducibleCore.gR D (Real.instNeg.neg t))     (instHMul.hMul       (D.prod fun i =>         instHAdd.hAdd (instHSub.hSub 1 (instHPow.hPow t (instHPow.hPow 3 i)))           (instHPow.hPow (instHPow.hPow t (instHPow.hPow 3 i)) 2))       (instHSub.hSub 3 (PascalRowsModThreeIrreducibleCore.rho D t)))",
+      "PascalRowsModThreeIrreducibleCore.ratio_lt": "∀ {u v : Real},   Real.instLT.lt 0 u →     Real.instLT.lt u v →       Real.instLE.le v 1 →         Real.instLT.lt           (instHDiv.hDiv (instHAdd.hAdd (instHAdd.hAdd 1 u) (instHPow.hPow u 2))             (instHAdd.hAdd (instHSub.hSub 1 u) (instHPow.hPow u 2)))           (instHDiv.hDiv (instHAdd.hAdd (instHAdd.hAdd 1 v) (instHPow.hPow v 2))             (instHAdd.hAdd (instHSub.hSub 1 v) (instHPow.hPow v 2)))",
+      "PascalRowsModThreeIrreducibleCore.rho_lt": "∀ {D : Finset Nat},   D.Nonempty →     ∀ {a b : Real},       Real.instLT.lt 0 a →         Real.instLT.lt a b →           Real.instLE.le b 1 →             Real.instLT.lt (PascalRowsModThreeIrreducibleCore.rho D a) (PascalRowsModThreeIrreducibleCore.rho D b)",
+      "PascalRowsModThreeIrreducibleCore.gR_exists_root": "∀ (D : Finset Nat),   instLENat.le 2 D.card →     Exists fun s =>       And (Real.instLT.lt (-1) s) (And (Real.instLT.lt s 0) (Eq (PascalRowsModThreeIrreducibleCore.gR D s) 0))",
+      "PascalRowsModThreeIrreducibleCore.rho_eq_three_of_root": "∀ (D : Finset Nat) {x : Real},   Eq (PascalRowsModThreeIrreducibleCore.gR D x) 0 → Eq (PascalRowsModThreeIrreducibleCore.rho D (Real.instNeg.neg x)) 3",
+      "PascalRowsModThreeIrreducibleCore.G_real_roots": "∀ (D : Finset Nat),   instLENat.le 2 D.card →     Exists fun r =>       Exists fun s =>         And (Real.instLT.lt r s)           (And (Real.instLT.lt s 0)             (And (Eq (instHMul.hMul r s) 1)               (Eq                 (Polynomial.map (DivisionRing.toRatAlgebra.algebraMap Rat Real)                     (PascalRowsModThreeIrreducibleCore.G D)).roots                 (Multiset.instInsert.insert r (Multiset.instSingleton.singleton s)))))"
+    },
+    "verify_axiom_queries_count": 95,
+    "trusted_definition_surface": [
+      "PascalRowsModThreeIrreducibleCore.B (PascalRowsModThreeIrreducibleCore.Defs)",
+      "PascalRowsModThreeIrreducibleCore.Bc (PascalRowsModThreeIrreducibleCore.Factor)",
+      "PascalRowsModThreeIrreducibleCore.G (PascalRowsModThreeIrreducibleCore.Defs)",
+      "PascalRowsModThreeIrreducibleCore.G._proof_1 (PascalRowsModThreeIrreducibleCore.Defs)",
+      "PascalRowsModThreeIrreducibleCore.Gt (PascalRowsModThreeIrreducibleCore.Factor)",
+      "PascalRowsModThreeIrreducibleCore.Gt._proof_1 (PascalRowsModThreeIrreducibleCore.Factor)",
+      "PascalRowsModThreeIrreducibleCore.gR (PascalRowsModThreeIrreducibleCore.RealRoots)",
+      "PascalRowsModThreeIrreducibleCore.gR._proof_1 (PascalRowsModThreeIrreducibleCore.RealRoots)",
+      "PascalRowsModThreeIrreducibleCore.gZ (PascalRowsModThreeIrreducibleCore.Irreducible)",
+      "PascalRowsModThreeIrreducibleCore.hZ (PascalRowsModThreeIrreducibleCore.Irreducible)",
+      "PascalRowsModThreeIrreducibleCore.hZ._proof_1 (PascalRowsModThreeIrreducibleCore.Irreducible)",
+      "PascalRowsModThreeIrreducibleCore.oProd (PascalRowsModThreeIrreducibleCore.Factor)",
+      "PascalRowsModThreeIrreducibleCore.places (PascalRowsModThreeIrreducibleCore.Defs)",
+      "PascalRowsModThreeIrreducibleCore.rho (PascalRowsModThreeIrreducibleCore.RealRoots)",
+      "PascalRowsModThreeIrreducibleCore.sProd (PascalRowsModThreeIrreducibleCore.Factor)",
+      "PascalRowsModThreeIrreducibleCore.tProd (PascalRowsModThreeIrreducibleCore.Factor)"
+    ],
+    "custom_definition_count": 16,
+    "spec_comparator_checked": 16,
+    "spec_comparator_theorems_checked": 13,
+    "spec_comparator_definitions_checked": 3,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "PascalRowsModThreeIrreducibleCore.B_eq_prod_mul_G": "∀ (n : ℕ), PascalRowsModThreeIrreducibleCore.B n = (∏ i ∈ PascalRowsModThreeIrreducibleCore.places n 1, (1 + Polynomial.X ^ 3 ^ i)) * PascalRowsModThreeIrreducibleCore.G (PascalRowsModThreeIrreducibleCore.places n 2)",
+      "PascalRowsModThreeIrreducibleCore.G_empty": "PascalRowsModThreeIrreducibleCore.G ∅ = 1",
+      "PascalRowsModThreeIrreducibleCore.G_singleton": "∀ (i : ℕ), PascalRowsModThreeIrreducibleCore.G {i} = (1 + Polynomial.X ^ 3 ^ i) ^ 2",
+      "PascalRowsModThreeIrreducibleCore.G_monic": "∀ (D : Finset ℕ), (PascalRowsModThreeIrreducibleCore.G D).Monic",
+      "PascalRowsModThreeIrreducibleCore.G_natDegree": "∀ (D : Finset ℕ), (PascalRowsModThreeIrreducibleCore.G D).natDegree = 2 * ∑ i ∈ D, 3 ^ i",
+      "PascalRowsModThreeIrreducibleCore.G_irreducible": "∀ (D : Finset ℕ), 2 ≤ D.card → Irreducible (PascalRowsModThreeIrreducibleCore.G D)",
+      "PascalRowsModThreeIrreducibleCore.one_add_X_pow_eq_prod_cyclotomic": "∀ (i : ℕ), 1 + Polynomial.X ^ 3 ^ i = ∏ j ∈ Finset.range (i + 1), Polynomial.cyclotomic (2 * 3 ^ j) ℚ",
+      "PascalRowsModThreeIrreducibleCore.cyclotomic_irreducible": "∀ (j : ℕ), Irreducible (Polynomial.cyclotomic (2 * 3 ^ j) ℚ)",
+      "PascalRowsModThreeIrreducibleCore.cyclotomic_factor_injective": "Function.Injective fun (j : ℕ) => Polynomial.cyclotomic (2 * 3 ^ j) ℚ",
+      "PascalRowsModThreeIrreducibleCore.B_eq_prod_cyclotomic_mul_G": "∀ (n : ℕ), PascalRowsModThreeIrreducibleCore.B n = (∏ i ∈ PascalRowsModThreeIrreducibleCore.places n 1, ∏ j ∈ Finset.range (i + 1), Polynomial.cyclotomic (2 * 3 ^ j) ℚ) * PascalRowsModThreeIrreducibleCore.G (PascalRowsModThreeIrreducibleCore.places n 2)",
+      "PascalRowsModThreeIrreducibleCore.B_natDegree": "∀ (n : ℕ), (PascalRowsModThreeIrreducibleCore.B n).natDegree = n",
+      "PascalRowsModThreeIrreducibleCore.B_irreducible_iff": "∀ (n : ℕ), Irreducible (PascalRowsModThreeIrreducibleCore.B n) ↔ n = 1 ∨ PascalRowsModThreeIrreducibleCore.places n 1 = ∅ ∧ 2 ≤ (PascalRowsModThreeIrreducibleCore.places n 2).card",
+      "PascalRowsModThreeIrreducibleCore.G_real_roots": "∀ (D : Finset ℕ), 2 ≤ D.card → ∃ (r : ℝ) (s : ℝ), r < s ∧ s < 0 ∧ r * s = 1 ∧ (Polynomial.map (algebraMap ℚ ℝ) (PascalRowsModThreeIrreducibleCore.G D)).roots = {r, s}"
+    },
+    "statement_sha256": {
+      "PascalRowsModThreeIrreducibleCore.B_eq_prod_mul_G": "633f2a300aa65641f7664abefe3ac68d6ed4d60389d0999aa2cb4de27cbabe32",
+      "PascalRowsModThreeIrreducibleCore.G_empty": "7178d8de501059011246c0d479df7f5b48f85aaa4d0a765c784b770c7c9586b9",
+      "PascalRowsModThreeIrreducibleCore.G_singleton": "1aedd84af128f8bb0ddac9f5ee2392d143775b5514c421d639ee13092ae6912e",
+      "PascalRowsModThreeIrreducibleCore.G_monic": "5415c5aa6a8b7ba7abd7671379e7e28e37830ccc390009d6733a7cdf72174d4e",
+      "PascalRowsModThreeIrreducibleCore.G_natDegree": "8283c307cef2402c27f895d6c5372331827750da63666b88f3dc1abf2793142a",
+      "PascalRowsModThreeIrreducibleCore.G_irreducible": "ae1e4892991c35cf8b7bb4dacfe13d62bd2f04d95fd3f8a39321dbfe716344d8",
+      "PascalRowsModThreeIrreducibleCore.one_add_X_pow_eq_prod_cyclotomic": "422de2cfbf1c51fb79529291f89401baa5e151a0712a9256b9d4b21f66aec801",
+      "PascalRowsModThreeIrreducibleCore.cyclotomic_irreducible": "147b906308a4291ad58d409d7eeff992cef1a1aa3b64ef4c27005dad310cbdae",
+      "PascalRowsModThreeIrreducibleCore.cyclotomic_factor_injective": "c798daa596f096c45d4b05f6ae1a16a9246309ec28ba2a0a6cf89d20ee8d00ba",
+      "PascalRowsModThreeIrreducibleCore.B_eq_prod_cyclotomic_mul_G": "eadd3c4988ad332fa9b6ceac5a2df789bd8c82e7d600417ab0733602cfe2d4a2",
+      "PascalRowsModThreeIrreducibleCore.B_natDegree": "7185b82691a16629b793c9688de8222807e007ed6cca1b7cda23eff94ddb4532",
+      "PascalRowsModThreeIrreducibleCore.B_irreducible_iff": "78a0bc017774587536a38abf56d21c6a57fd8ca7aaaf17c6a042f0484c2a2907",
+      "PascalRowsModThreeIrreducibleCore.G_real_roots": "3004c2455994b40894e5cf35926fda87e874ae1763267c8422badffb72dc24c7"
+    },
+    "binders": {
+      "PascalRowsModThreeIrreducibleCore.B_eq_prod_mul_G": 1,
+      "PascalRowsModThreeIrreducibleCore.G_empty": 0,
+      "PascalRowsModThreeIrreducibleCore.G_singleton": 1,
+      "PascalRowsModThreeIrreducibleCore.G_monic": 1,
+      "PascalRowsModThreeIrreducibleCore.G_natDegree": 1,
+      "PascalRowsModThreeIrreducibleCore.G_irreducible": 2,
+      "PascalRowsModThreeIrreducibleCore.one_add_X_pow_eq_prod_cyclotomic": 1,
+      "PascalRowsModThreeIrreducibleCore.cyclotomic_irreducible": 1,
+      "PascalRowsModThreeIrreducibleCore.cyclotomic_factor_injective": 0,
+      "PascalRowsModThreeIrreducibleCore.B_eq_prod_cyclotomic_mul_G": 1,
+      "PascalRowsModThreeIrreducibleCore.B_natDegree": 1,
+      "PascalRowsModThreeIrreducibleCore.B_irreducible_iff": 1,
+      "PascalRowsModThreeIrreducibleCore.G_real_roots": 2
+    },
+    "witness_coverage": {
+      "PascalRowsModThreeIrreducibleCore.B_eq_prod_mul_G": "inapplicable",
+      "PascalRowsModThreeIrreducibleCore.G_empty": "inapplicable",
+      "PascalRowsModThreeIrreducibleCore.G_singleton": "inapplicable",
+      "PascalRowsModThreeIrreducibleCore.G_monic": "inapplicable",
+      "PascalRowsModThreeIrreducibleCore.G_natDegree": "inapplicable",
+      "PascalRowsModThreeIrreducibleCore.G_irreducible": "required",
+      "PascalRowsModThreeIrreducibleCore.one_add_X_pow_eq_prod_cyclotomic": "inapplicable",
+      "PascalRowsModThreeIrreducibleCore.cyclotomic_irreducible": "inapplicable",
+      "PascalRowsModThreeIrreducibleCore.cyclotomic_factor_injective": "inapplicable",
+      "PascalRowsModThreeIrreducibleCore.B_eq_prod_cyclotomic_mul_G": "inapplicable",
+      "PascalRowsModThreeIrreducibleCore.B_natDegree": "inapplicable",
+      "PascalRowsModThreeIrreducibleCore.B_irreducible_iff": "inapplicable",
+      "PascalRowsModThreeIrreducibleCore.G_real_roots": "required"
+    },
+    "nonvacuity": {
+      "PascalRowsModThreeIrreducibleCore.B_eq_prod_mul_G": "∃ (n : ℕ), True",
+      "PascalRowsModThreeIrreducibleCore.G_empty": "True",
+      "PascalRowsModThreeIrreducibleCore.G_singleton": "∃ (i : ℕ), True",
+      "PascalRowsModThreeIrreducibleCore.G_monic": "∃ (D : Finset ℕ), True",
+      "PascalRowsModThreeIrreducibleCore.G_natDegree": "∃ (D : Finset ℕ), True",
+      "PascalRowsModThreeIrreducibleCore.G_irreducible": "∃ (D : Finset ℕ) (_ : 2 ≤ D.card), True",
+      "PascalRowsModThreeIrreducibleCore.one_add_X_pow_eq_prod_cyclotomic": "∃ (i : ℕ), True",
+      "PascalRowsModThreeIrreducibleCore.cyclotomic_irreducible": "∃ (j : ℕ), True",
+      "PascalRowsModThreeIrreducibleCore.cyclotomic_factor_injective": "True",
+      "PascalRowsModThreeIrreducibleCore.B_eq_prod_cyclotomic_mul_G": "∃ (n : ℕ), True",
+      "PascalRowsModThreeIrreducibleCore.B_natDegree": "∃ (n : ℕ), True",
+      "PascalRowsModThreeIrreducibleCore.B_irreducible_iff": "∃ (n : ℕ), True",
+      "PascalRowsModThreeIrreducibleCore.G_real_roots": "∃ (D : Finset ℕ) (_ : 2 ≤ D.card), True"
+    },
+    "witnesses": {
+      "PascalRowsModThreeIrreducibleCore.B_eq_prod_cyclotomic_mul_G": [],
+      "PascalRowsModThreeIrreducibleCore.B_eq_prod_mul_G": [],
+      "PascalRowsModThreeIrreducibleCore.B_irreducible_iff": [],
+      "PascalRowsModThreeIrreducibleCore.B_natDegree": [],
+      "PascalRowsModThreeIrreducibleCore.G_empty": [],
+      "PascalRowsModThreeIrreducibleCore.G_irreducible": [
+        "PascalRowsModThreeIrreducibleCore.G_irreducible_nonvacuous",
+        "PascalRowsModThreeIrreducibleCore.G_real_roots_nonvacuous"
+      ],
+      "PascalRowsModThreeIrreducibleCore.G_monic": [],
+      "PascalRowsModThreeIrreducibleCore.G_natDegree": [],
+      "PascalRowsModThreeIrreducibleCore.G_real_roots": [
+        "PascalRowsModThreeIrreducibleCore.G_irreducible_nonvacuous",
+        "PascalRowsModThreeIrreducibleCore.G_real_roots_nonvacuous"
+      ],
+      "PascalRowsModThreeIrreducibleCore.G_singleton": [],
+      "PascalRowsModThreeIrreducibleCore.cyclotomic_factor_injective": [],
+      "PascalRowsModThreeIrreducibleCore.cyclotomic_irreducible": [],
+      "PascalRowsModThreeIrreducibleCore.one_add_X_pow_eq_prod_cyclotomic": []
+    },
+    "surface": [
+      "PascalRowsModThreeIrreducibleCore.G",
+      "PascalRowsModThreeIrreducibleCore.places",
+      "PascalRowsModThreeIrreducibleCore.B"
+    ],
+    "domain_model_surface": [
+      "PascalRowsModThreeIrreducibleCore.G",
+      "PascalRowsModThreeIrreducibleCore.places",
+      "PascalRowsModThreeIrreducibleCore.B"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "PascalRowsModThreeIrreducibleCore.B",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PascalRowsModThreeIrreducibleCore.B_natDegree",
+        "details": [
+          "Polynomial.natDegree"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PascalRowsModThreeIrreducibleCore.G",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PascalRowsModThreeIrreducibleCore.G_natDegree",
+        "details": [
+          "Polynomial.natDegree"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PascalRowsModThreeIrreducibleCore.G_irreducible_nonvacuous",
+        "statement": "∃ (D : Finset ℕ) (_ : 2 ≤ D.card), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PascalRowsModThreeIrreducibleCore.G"
+        ],
+        "name": "PascalRowsModThreeIrreducibleCore.G_range_two_irreducible",
+        "statement": "Irreducible (PascalRowsModThreeIrreducibleCore.G (Finset.range 2))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PascalRowsModThreeIrreducibleCore.G_real_roots_nonvacuous",
+        "statement": "∃ (D : Finset ℕ) (_ : 2 ≤ D.card), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PascalRowsModThreeIrreducibleCore.places"
+        ],
+        "name": "PascalRowsModThreeIrreducibleCore.zero_mem_places_five_two",
+        "statement": "0 ∈ PascalRowsModThreeIrreducibleCore.places 5 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PascalRowsModThreeIrreducibleCore.B"
+        ],
+        "name": "PascalRowsModThreeIrreducibleCore.B_one_irreducible",
+        "statement": "Irreducible (PascalRowsModThreeIrreducibleCore.B 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PascalRowsModThreeIrreducibleCore.places"
+        ],
+        "name": "PascalRowsModThreeIrreducibleCore.one_not_mem_places_five_two",
+        "statement": "1 ∉ PascalRowsModThreeIrreducibleCore.places 5 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PascalRowsModThreeIrreducibleCore.B"
+        ],
+        "name": "PascalRowsModThreeIrreducibleCore.B_three_natDegree_ne_two",
+        "statement": "(PascalRowsModThreeIrreducibleCore.B 3).natDegree ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PascalRowsModThreeIrreducibleCore.G"
+        ],
+        "name": "PascalRowsModThreeIrreducibleCore.G_range_two_ne_one",
+        "statement": "PascalRowsModThreeIrreducibleCore.G (Finset.range 2) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PascalRowsModThreeIrreducibleCore.G"
+        ],
+        "name": "PascalRowsModThreeIrreducibleCore.G_range_two_real_roots",
+        "statement": "∃ (r : ℝ) (s : ℝ), r < s ∧ s < 0 ∧ r * s = 1 ∧ (Polynomial.map (algebraMap ℚ ℝ) (PascalRowsModThreeIrreducibleCore.G (Finset.range 2))).roots = {r, s}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PascalRowsModThreeIrreducibleCore.G"
+        ],
+        "name": "PascalRowsModThreeIrreducibleCore.G_empty_not_irreducible",
+        "statement": "¬Irreducible (PascalRowsModThreeIrreducibleCore.G ∅)"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "PascalRowsModThreeIrreducibleCore.B_one_irreducible",
+        "PascalRowsModThreeIrreducibleCore.G_range_two_irreducible",
+        "PascalRowsModThreeIrreducibleCore.G_range_two_real_roots",
+        "PascalRowsModThreeIrreducibleCore.zero_mem_places_five_two"
+      ],
+      "negative": [
+        "PascalRowsModThreeIrreducibleCore.B_three_natDegree_ne_two",
+        "PascalRowsModThreeIrreducibleCore.G_empty_not_irreducible",
+        "PascalRowsModThreeIrreducibleCore.G_range_two_ne_one",
+        "PascalRowsModThreeIrreducibleCore.one_not_mem_places_five_two"
+      ]
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "definitions": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "kind": "def",
+      "name": "PascalRowsModThreeIrreducibleCore.B",
+      "type": "ℕ → Polynomial ℚ",
+      "value": "fun (n : ℕ) => ∑ k ∈ Finset.range (n + 1), Polynomial.C ↑(n.choose k % 3) * Polynomial.X ^ k",
+      "value_typed": "fun (n : ℕ) => ∑ k ∈ Finset.range (n + 1), (Polynomial.C : ℚ → Polynomial ℚ) (↑(n.choose k % 3) : ℚ) * Polynomial.X ^ k"
+    },
+    {
+      "equations": [
+        {
+          "name": "PascalRowsModThreeIrreducibleCore.G.eq_1",
+          "statement": "∀ (D : Finset ℕ), PascalRowsModThreeIrreducibleCore.G D = (Polynomial.C : ℚ → Polynomial ℚ) (1 / 2) * (3 * ∏ i ∈ D, (1 + Polynomial.X ^ 3 ^ i + (Polynomial.X ^ 3 ^ i) ^ 2) - ∏ i ∈ D, (1 - Polynomial.X ^ 3 ^ i + (Polynomial.X ^ 3 ^ i) ^ 2))"
+        }
+      ],
+      "kind": "def",
+      "name": "PascalRowsModThreeIrreducibleCore.G",
+      "type": "Finset ℕ → Polynomial ℚ",
+      "value": "fun (D : Finset ℕ) =>\n  Polynomial.C (1 / 2) *\n    (3 * ∏ i ∈ D, (1 + Polynomial.X ^ 3 ^ i + (Polynomial.X ^ 3 ^ i) ^ 2) -\n      ∏ i ∈ D, (1 - Polynomial.X ^ 3 ^ i + (Polynomial.X ^ 3 ^ i) ^ 2))",
+      "value_typed": "fun (D : Finset ℕ) =>\n  (Polynomial.C : ℚ → Polynomial ℚ) (1 / 2) *\n    (3 * ∏ i ∈ D, (1 + Polynomial.X ^ 3 ^ i + (Polynomial.X ^ 3 ^ i) ^ 2) -\n      ∏ i ∈ D, (1 - Polynomial.X ^ 3 ^ i + (Polynomial.X ^ 3 ^ i) ^ 2))"
+    },
+    {
+      "kind": "def",
+      "name": "PascalRowsModThreeIrreducibleCore.places",
+      "type": "ℕ → ℕ → Finset ℕ",
+      "value": "fun (n d : ℕ) => {i ∈ Finset.range (Nat.digits 3 n).length | (Nat.digits 3 n).getD i 0 = d}"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "PascalRowsModThreeIrreducibleCore.B",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "PascalRowsModThreeIrreducibleCore.B_natDegree",
+      "details": [
+        "Polynomial.natDegree"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "PascalRowsModThreeIrreducibleCore.G",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "PascalRowsModThreeIrreducibleCore.G_natDegree",
+      "details": [
+        "Polynomial.natDegree"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "PascalRowsModThreeIrreducibleCore.B_eq_prod_cyclotomic_mul_G",
+      "statement": "∀ (n : ℕ), PascalRowsModThreeIrreducibleCore.B n = (∏ i ∈ PascalRowsModThreeIrreducibleCore.places n 1, ∏ j ∈ Finset.range (i + 1), Polynomial.cyclotomic (2 * 3 ^ j) ℚ) * PascalRowsModThreeIrreducibleCore.G (PascalRowsModThreeIrreducibleCore.places n 2)",
+      "statement_sha256": "eadd3c4988ad332fa9b6ceac5a2df789bd8c82e7d600417ab0733602cfe2d4a2"
+    },
+    {
+      "name": "PascalRowsModThreeIrreducibleCore.B_eq_prod_mul_G",
+      "statement": "∀ (n : ℕ), PascalRowsModThreeIrreducibleCore.B n = (∏ i ∈ PascalRowsModThreeIrreducibleCore.places n 1, (1 + Polynomial.X ^ 3 ^ i)) * PascalRowsModThreeIrreducibleCore.G (PascalRowsModThreeIrreducibleCore.places n 2)",
+      "statement_sha256": "633f2a300aa65641f7664abefe3ac68d6ed4d60389d0999aa2cb4de27cbabe32"
+    },
+    {
+      "name": "PascalRowsModThreeIrreducibleCore.B_irreducible_iff",
+      "statement": "∀ (n : ℕ), Irreducible (PascalRowsModThreeIrreducibleCore.B n) ↔ n = 1 ∨ PascalRowsModThreeIrreducibleCore.places n 1 = ∅ ∧ 2 ≤ (PascalRowsModThreeIrreducibleCore.places n 2).card",
+      "statement_sha256": "78a0bc017774587536a38abf56d21c6a57fd8ca7aaaf17c6a042f0484c2a2907"
+    },
+    {
+      "name": "PascalRowsModThreeIrreducibleCore.B_natDegree",
+      "statement": "∀ (n : ℕ), (PascalRowsModThreeIrreducibleCore.B n).natDegree = n",
+      "statement_sha256": "7185b82691a16629b793c9688de8222807e007ed6cca1b7cda23eff94ddb4532"
+    },
+    {
+      "name": "PascalRowsModThreeIrreducibleCore.G_empty",
+      "statement": "PascalRowsModThreeIrreducibleCore.G ∅ = 1",
+      "statement_sha256": "7178d8de501059011246c0d479df7f5b48f85aaa4d0a765c784b770c7c9586b9"
+    },
+    {
+      "name": "PascalRowsModThreeIrreducibleCore.G_irreducible",
+      "statement": "∀ (D : Finset ℕ), 2 ≤ D.card → Irreducible (PascalRowsModThreeIrreducibleCore.G D)",
+      "statement_sha256": "ae1e4892991c35cf8b7bb4dacfe13d62bd2f04d95fd3f8a39321dbfe716344d8"
+    },
+    {
+      "name": "PascalRowsModThreeIrreducibleCore.G_monic",
+      "statement": "∀ (D : Finset ℕ), (PascalRowsModThreeIrreducibleCore.G D).Monic",
+      "statement_sha256": "5415c5aa6a8b7ba7abd7671379e7e28e37830ccc390009d6733a7cdf72174d4e"
+    },
+    {
+      "name": "PascalRowsModThreeIrreducibleCore.G_natDegree",
+      "statement": "∀ (D : Finset ℕ), (PascalRowsModThreeIrreducibleCore.G D).natDegree = 2 * ∑ i ∈ D, 3 ^ i",
+      "statement_sha256": "8283c307cef2402c27f895d6c5372331827750da63666b88f3dc1abf2793142a"
+    },
+    {
+      "name": "PascalRowsModThreeIrreducibleCore.G_real_roots",
+      "statement": "∀ (D : Finset ℕ), 2 ≤ D.card → ∃ (r : ℝ) (s : ℝ), r < s ∧ s < 0 ∧ r * s = 1 ∧ (Polynomial.map (algebraMap ℚ ℝ) (PascalRowsModThreeIrreducibleCore.G D)).roots = {r, s}",
+      "statement_sha256": "3004c2455994b40894e5cf35926fda87e874ae1763267c8422badffb72dc24c7"
+    },
+    {
+      "name": "PascalRowsModThreeIrreducibleCore.G_singleton",
+      "statement": "∀ (i : ℕ), PascalRowsModThreeIrreducibleCore.G {i} = (1 + Polynomial.X ^ 3 ^ i) ^ 2",
+      "statement_sha256": "1aedd84af128f8bb0ddac9f5ee2392d143775b5514c421d639ee13092ae6912e"
+    },
+    {
+      "name": "PascalRowsModThreeIrreducibleCore.cyclotomic_factor_injective",
+      "statement": "Function.Injective fun (j : ℕ) => Polynomial.cyclotomic (2 * 3 ^ j) ℚ",
+      "statement_sha256": "c798daa596f096c45d4b05f6ae1a16a9246309ec28ba2a0a6cf89d20ee8d00ba"
+    },
+    {
+      "name": "PascalRowsModThreeIrreducibleCore.cyclotomic_irreducible",
+      "statement": "∀ (j : ℕ), Irreducible (Polynomial.cyclotomic (2 * 3 ^ j) ℚ)",
+      "statement_sha256": "147b906308a4291ad58d409d7eeff992cef1a1aa3b64ef4c27005dad310cbdae"
+    },
+    {
+      "name": "PascalRowsModThreeIrreducibleCore.one_add_X_pow_eq_prod_cyclotomic",
+      "statement": "∀ (i : ℕ), 1 + Polynomial.X ^ 3 ^ i = ∏ j ∈ Finset.range (i + 1), Polynomial.cyclotomic (2 * 3 ^ j) ℚ",
+      "statement_sha256": "422de2cfbf1c51fb79529291f89401baa5e151a0712a9256b9d4b21f66aec801"
+    }
+  ]
+}

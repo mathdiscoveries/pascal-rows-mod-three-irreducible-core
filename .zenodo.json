@@ -1,0 +1,39 @@
+{
+  "upload_type": "software",
+  "title": "Rows of Pascal's triangle mod 3 factor over Q by their ternary digits: one irreducible core once two digits are 2",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization of the factorization over Q of the row polynomials B_n(x) = sum_k (C(n,k) mod 3) x^k of Pascal's triangle mod 3. Each ternary digit 1 of n at place i contributes 1 + x^(3^i), a product of the cyclotomic polynomials Phi_(2*3^j) for j <= i, and the digits 2 together contribute one core factor G_D, which is irreducible over Q of degree 2 * sum 3^i once n has two or more digits 2. So B_n is irreducible exactly when n = 1 or n has no digit 1 and at least two digits 2. For every finite D with at least two elements, G_D has exactly two simple negative real roots with product 1. The case of at most one digit 2 is due to Mathonet, Rigo, Stipulanti and Zenaidi (arXiv:2201.06636). All 5 main theorems and 8 supporting statements (13 comparison targets) are proved. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "Pascal's triangle",
+    "binomial coefficients modulo 3",
+    "irreducible polynomials",
+    "cyclotomic polynomials",
+    "Palomar Registry"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/pascal-rows-mod-three-irreducible-core",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2201.06636",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1011.6083",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
