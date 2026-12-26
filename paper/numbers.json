@@ -1,0 +1,376 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "exhaustive_729_rows_factorization",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "all_57_cores_eisenstein",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "consecutive_block_identities",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sturm_four_smallest_cores",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p5_n312_higher_valuation_witness",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "b8_val_3": {
+      "auxiliary": false,
+      "key": "b8_val_3",
+      "note": "Base-3 row integer t_{3,8} = B_8(3) (OEIS A173019)",
+      "ratio": null,
+      "raw": "12301",
+      "tex": "12{,}301",
+      "word": "twelve thousand three hundred one"
+    },
+    "cores_ge2_total": {
+      "auxiliary": false,
+      "key": "cores_ge2_total",
+      "note": "Distinct core polynomials G_D with D subseteq {0..5} and |D| >= 2",
+      "ratio": null,
+      "raw": "57",
+      "tex": "57",
+      "word": "fifty-seven"
+    },
+    "d012_deg": {
+      "auxiliary": false,
+      "key": "d012_deg",
+      "note": "Degree of G_(0, 1, 2)",
+      "ratio": null,
+      "raw": "26",
+      "tex": "26",
+      "word": "twenty-six"
+    },
+    "d012_gap_e9": {
+      "auxiliary": false,
+      "key": "d012_gap_e9",
+      "note": "Distance (-s - 1/2) * 10^9 for G_{0,1,2} (2 dp, exact bracket)",
+      "ratio": null,
+      "raw": "5.59",
+      "tex": "5.59",
+      "word": null
+    },
+    "d012_nonreal": {
+      "auxiliary": false,
+      "key": "d012_nonreal",
+      "note": "Total non-real complex roots of G_(0, 1, 2)",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "d012_r_root": {
+      "auxiliary": false,
+      "key": "d012_r_root",
+      "note": "Outer negative real root r = 1/s < -1 of G_(0, 1, 2) (6 dp, exact bracket)",
+      "ratio": null,
+      "raw": "-2.000000",
+      "tex": "-2.000000",
+      "word": null
+    },
+    "d012_s_root": {
+      "auxiliary": false,
+      "key": "d012_s_root",
+      "note": "Inner negative real root s in (-1,0) of G_(0, 1, 2) (6 dp, exact bracket)",
+      "ratio": null,
+      "raw": "-0.500000",
+      "tex": "-0.500000",
+      "word": null
+    },
+    "d012_s_root_10dp": {
+      "auxiliary": false,
+      "key": "d012_s_root_10dp",
+      "note": "Inner real root s of G_{0,1,2} to 10 decimal places (exact bracket)",
+      "ratio": null,
+      "raw": "-0.5000000056",
+      "tex": "-0.5000000056",
+      "word": null
+    },
+    "d012_uc_roots": {
+      "auxiliary": false,
+      "key": "d012_uc_roots",
+      "note": "Non-real roots of G_(0, 1, 2) on |z| = 1 (exact Chebyshev Sturm count)",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "d012_val_m1": {
+      "auxiliary": false,
+      "key": "d012_val_m1",
+      "note": "Value G_(0, 1, 2)(-1)",
+      "ratio": null,
+      "raw": "-12",
+      "tex": "-12",
+      "word": "minus twelve"
+    },
+    "d01_deg": {
+      "auxiliary": false,
+      "key": "d01_deg",
+      "note": "Degree of G_(0, 1)",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "d01_nonreal": {
+      "auxiliary": false,
+      "key": "d01_nonreal",
+      "note": "Total non-real complex roots of G_(0, 1)",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "d01_r_root": {
+      "auxiliary": false,
+      "key": "d01_r_root",
+      "note": "Outer negative real root r = 1/s < -1 of G_(0, 1) (6 dp, exact bracket)",
+      "ratio": null,
+      "raw": "-1.994004",
+      "tex": "-1.994004",
+      "word": null
+    },
+    "d01_s_root": {
+      "auxiliary": false,
+      "key": "d01_s_root",
+      "note": "Inner negative real root s in (-1,0) of G_(0, 1) (6 dp, exact bracket)",
+      "ratio": null,
+      "raw": "-0.501503",
+      "tex": "-0.501503",
+      "word": null
+    },
+    "d01_uc_roots": {
+      "auxiliary": false,
+      "key": "d01_uc_roots",
+      "note": "Non-real roots of G_(0, 1) on |z| = 1 (exact Chebyshev Sturm count)",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "d01_val_m1": {
+      "auxiliary": false,
+      "key": "d01_val_m1",
+      "note": "Value G_(0, 1)(-1)",
+      "ratio": null,
+      "raw": "-3",
+      "tex": "-3",
+      "word": "minus three"
+    },
+    "d02_deg": {
+      "auxiliary": false,
+      "key": "d02_deg",
+      "note": "Degree of G_(0, 2)",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "d02_nonreal": {
+      "auxiliary": false,
+      "key": "d02_nonreal",
+      "note": "Total non-real complex roots of G_(0, 2)",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "d02_r_root": {
+      "auxiliary": false,
+      "key": "d02_r_root",
+      "note": "Outer negative real root r = 1/s < -1 of G_(0, 2) (6 dp, exact bracket)",
+      "ratio": null,
+      "raw": "-1.430630",
+      "tex": "-1.430630",
+      "word": null
+    },
+    "d02_s_root": {
+      "auxiliary": false,
+      "key": "d02_s_root",
+      "note": "Inner negative real root s in (-1,0) of G_(0, 2) (6 dp, exact bracket)",
+      "ratio": null,
+      "raw": "-0.698993",
+      "tex": "-0.698993",
+      "word": null
+    },
+    "d02_uc_roots": {
+      "auxiliary": false,
+      "key": "d02_uc_roots",
+      "note": "Non-real roots of G_(0, 2) on |z| = 1 (exact Chebyshev Sturm count)",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "d02_val_m1": {
+      "auxiliary": false,
+      "key": "d02_val_m1",
+      "note": "Value G_(0, 2)(-1)",
+      "ratio": null,
+      "raw": "-3",
+      "tex": "-3",
+      "word": "minus three"
+    },
+    "d12_deg": {
+      "auxiliary": false,
+      "key": "d12_deg",
+      "note": "Degree of G_(1, 2)",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "d12_nonreal": {
+      "auxiliary": false,
+      "key": "d12_nonreal",
+      "note": "Total non-real complex roots of G_(1, 2)",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "d12_r_root": {
+      "auxiliary": false,
+      "key": "d12_r_root",
+      "note": "Outer negative real root r = 1/s < -1 of G_(1, 2) (6 dp, exact bracket)",
+      "ratio": null,
+      "raw": "-1.258661",
+      "tex": "-1.258661",
+      "word": null
+    },
+    "d12_s_root": {
+      "auxiliary": false,
+      "key": "d12_s_root",
+      "note": "Inner negative real root s in (-1,0) of G_(1, 2) (6 dp, exact bracket)",
+      "ratio": null,
+      "raw": "-0.794495",
+      "tex": "-0.794495",
+      "word": null
+    },
+    "d12_uc_roots": {
+      "auxiliary": false,
+      "key": "d12_uc_roots",
+      "note": "Non-real roots of G_(1, 2) on |z| = 1 (exact Chebyshev Sturm count)",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "d12_val_m1": {
+      "auxiliary": false,
+      "key": "d12_val_m1",
+      "note": "Value G_(1, 2)(-1)",
+      "ratio": null,
+      "raw": "-3",
+      "tex": "-3",
+      "word": "minus three"
+    },
+    "direct_shift_cores": {
+      "auxiliary": false,
+      "key": "direct_shift_cores",
+      "note": "Distinct cores on D subseteq {0..5} verified by explicit Z[z] shift G_D(z-1)",
+      "ratio": null,
+      "raw": "57",
+      "tex": "57",
+      "word": "fifty-seven"
+    },
+    "irred_count_100": {
+      "auxiliary": false,
+      "key": "irred_count_100",
+      "note": "Irreducible rows B_n with 1 <= n <= 100",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "irred_count_728": {
+      "auxiliary": false,
+      "key": "irred_count_728",
+      "note": "Irreducible rows B_n with 1 <= n <= 728",
+      "ratio": null,
+      "raw": "58",
+      "tex": "58",
+      "word": "fifty-eight"
+    },
+    "max_checked_n": {
+      "auxiliary": false,
+      "key": "max_checked_n",
+      "note": "Upper index 3^6 - 1 = 728 of exhaustive row factorization check",
+      "ratio": null,
+      "raw": "728",
+      "tex": "728",
+      "word": "seven hundred twenty-eight"
+    },
+    "p5_n312_val_m1": {
+      "auxiliary": false,
+      "key": "p5_n312_val_m1",
+      "note": "Evaluation B_312^(5)(-1) = 25 = 5^2 for p=5, n=312=(2222)_5 with no Phi_{2*5^j} factor",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "pos_rows_checked": {
+      "auxiliary": false,
+      "key": "pos_rows_checked",
+      "note": "Positive rows 1 <= n <= 728 verified exhaustively",
+      "ratio": null,
+      "raw": "728",
+      "tex": "728",
+      "word": "seven hundred twenty-eight"
+    },
+    "rows_checked": {
+      "auxiliary": false,
+      "key": "rows_checked",
+      "note": "Total rows 0 <= n <= 728 verified exhaustively",
+      "ratio": null,
+      "raw": "729",
+      "tex": "729",
+      "word": "seven hundred twenty-nine"
+    },
+    "rows_with_ge2_twos": {
+      "auxiliary": false,
+      "key": "rows_with_ge2_twos",
+      "note": "Rows in 0 <= n <= 728 with |D| >= 2",
+      "ratio": null,
+      "raw": "473",
+      "tex": "473",
+      "word": "four hundred seventy-three"
+    },
+    "sturm_cores_checked": {
+      "auxiliary": false,
+      "key": "sturm_cores_checked",
+      "note": "Smallest irreducible cores verified by exact integer Sturm chains",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "subsets_total": {
+      "auxiliary": false,
+      "key": "subsets_total",
+      "note": "Total subsets D of {0..5}",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    }
+  }
+}
