@@ -65,6 +65,10 @@ Independent Palomar Comparator verification against `comparator.json` (`Challeng
 - The cyclotomic splitting of `1 + x^(3^i)` is classical.
 
 What this package adds beyond Mathonet et al. and Shevelev is the case of two or more digits 2: the single core factor `G_D` for every `n`, its irreducibility and degree, the irreducibility criterion for `B_n`, and the two negative real roots of `G_D`. These were not found in the searches logged. The companion archive record is at https://mathdiscoveries.org/results/pascal-rows-mod-three-irreducible-core.
+- Hieu D. Nguyen, "A Digital Binomial Theorem" ([arXiv:1412.3181](https://arxiv.org/abs/1412.3181)).
+- J.-P Allouche, F von Haeseler, H.-O Peitgen, G Skordev, "Linear cellular automata, finite automata and Pascal's triangle" ([doi:10.1016/0166-218x(94)00132-w](https://doi.org/10.1016/0166-218x(94)00132-w)).
+- Roland Bacher, Robin Chapman, "Symmetric Pascal matrices modulo p" ([doi:10.1016/j.ejc.2003.06.001](https://doi.org/10.1016/j.ejc.2003.06.001)).
+- KARL DILCHER, KENNETH B. STOLARSKY, "A POLYNOMIAL ANALOGUE TO THE STERN SEQUENCE" ([doi:10.1142/s179304210700081x](https://doi.org/10.1142/s179304210700081x)).
 
 ## Provenance and Review Status
 

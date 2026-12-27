@@ -92,6 +92,47 @@ sources:
       minimal polynomial A(z) illuminate the unit-circle non-real roots of the
       consecutive-block cores G_{D_m}(-z) (with A(z) = z - 2). Background
       context only; not part of the 13 Lean theorems.
+  - title: "A Digital Binomial Theorem"
+    authors:
+      - "Hieu D. Nguyen"
+    id: "arXiv:1412.3181"
+    type: paper
+    location: "https://arxiv.org/abs/1412.3181"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Linear cellular automata, finite automata and Pascal's triangle"
+    authors:
+      - "J.-P Allouche"
+      - "F von Haeseler"
+      - "H.-O Peitgen"
+      - "G Skordev"
+    id: "doi:10.1016/0166-218x(94)00132-w"
+    type: paper
+    location: "https://doi.org/10.1016/0166-218x(94)00132-w"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Symmetric Pascal matrices modulo p"
+    authors:
+      - "Roland Bacher"
+      - "Robin Chapman"
+    id: "doi:10.1016/j.ejc.2003.06.001"
+    type: paper
+    location: "https://doi.org/10.1016/j.ejc.2003.06.001"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "A POLYNOMIAL ANALOGUE TO THE STERN SEQUENCE"
+    authors:
+      - "KARL DILCHER"
+      - "KENNETH B. STOLARSKY"
+    id: "doi:10.1142/s179304210700081x"
+    type: paper
+    location: "https://doi.org/10.1142/s179304210700081x"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
