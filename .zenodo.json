@@ -39,6 +39,21 @@
       "identifier": "https://arxiv.org/abs/1011.6083",
       "relation": "references",
       "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0166-218x(94)00132-w",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.ejc.2003.06.001",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1142/s179304210700081x",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ]
 }

@@ -16,7 +16,7 @@ project:
     product 1. At most one digit 2 is due to Mathonet, Rigo, Stipulanti and
     Zenaidi (arXiv:2201.06636); two or more digits 2 was not found in the
     searches logged. All 5 main theorems and 8 supporting statements (13
-    comparison targets) have zero sorry, zero native_decide, and standard
+    comparison targets) have sorry-free library proofs, zero native_decide, and standard
     axioms only.
     https://mathdiscoveries.org/results/pascal-rows-mod-three-irreducible-core
   authors:
@@ -34,9 +34,9 @@ sources:
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25372346"
-    type: original-proof
+    type: paper
     location: "https://doi.org/10.5281/zenodo.25372346"
-    relationship: other
+    relationship: formalizes
     author_endorsement: participated
     note: >-
       Companion result page (no standalone manuscript deposited yet). All 5
