@@ -1,6 +1,6 @@
 {
   "upload_type": "software",
-  "title": "Rows of Pascal's triangle mod 3 factor over Q by their ternary digits: one irreducible core once two digits are 2",
+  "title": "Rational factorization of Pascal row polynomials mod 3",
   "creators": [
     {
       "name": "Hughes, Tyler B.",
@@ -54,6 +54,16 @@
       "identifier": "https://doi.org/10.1142/s179304210700081x",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1008.0731",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1412.3181",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ]
 }

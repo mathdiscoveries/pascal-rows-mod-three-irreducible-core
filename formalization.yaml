@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Rows of Pascal's triangle mod 3 factor over Q by their ternary digits"
+  name: "Rational factorization of Pascal row polynomials mod 3"
   description: >-
     Lean 4 + Mathlib formalization factoring over Q the row polynomials
     B_n(x) = sum_k (C(n,k) mod 3) x^k of Pascal's triangle mod 3. Writing n in
@@ -30,7 +30,7 @@ classification:
   msc2020: ["11B65", "12E05", "11R18", "05A10"]
 
 sources:
-  - title: "Rows of Pascal's triangle mod 3 factor over Q by their ternary digits: one irreducible core once two digits are 2"
+  - title: "Rational factorization of Pascal row polynomials mod 3"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25372346"
